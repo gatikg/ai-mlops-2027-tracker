@@ -112,10 +112,10 @@ SRC = json.loads((HERE / "lessons/sources.json").read_text(encoding="utf-8")); L
 STEP = ["How it works", "Do it", "Traps", "Prove it"]
 want = {t["id"] for l in P["levels"] for t in l["topics"]}; have = set()
 for f in sorted((HERE / "lessons").glob("*.md")):
-    parts = re.split(r"(?m)^## (t\d+-\d+|n\d+)$", f.read_text(encoding="utf-8"))
+    parts = re.split(r"(?m)^## (t\d+-\d+|[nx]\d+)$", f.read_text(encoding="utf-8"))
     for lid, text in zip(parts[1::2], parts[2::2]):
         if lid in have: err.append("two lessons: " + lid)
-        have.add(lid); words += len(text.split()); meta = dict(re.findall(r"(?m)^(status|title): (.+)$", text)) if lid[0] == "n" else {}
+        have.add(lid); words += len(text.split()); meta = dict(re.findall(r"(?m)^(status|title): (.+)$", text)) if lid[0] in "nx" else {}
         if meta: text = re.sub(r"(?m)^(status|title): .+\n", "", text)
         bits = re.split(r"(?m)^### (How it works|Do it|Traps|Prove it|Go deeper)$", text.strip()); secs = []; idea = md(bits[0].strip()).replace("<p>", '<p class="idea">')
         if meta: RADAR.append({"id": lid, **meta, "lead": " ".join(re.split(r"(?<=[.?!])\s", re.sub(r"[*`]", "", bits[0].strip()))[:2])})
@@ -138,7 +138,7 @@ for f in sorted((HERE / "lessons").glob("*.md")):
             if name == "How it works": name, h = "Learn", idea + "<h3>How it works</h3>" + h
             secs.append((name, h))
         LESSONS += f'<article data-l="{lid}">' + "".join(f'<section data-s="{n}">{h}</section>' for n, h in secs) + "</article>"
-RADAR.sort(key=lambda r: int(r["id"][1:]))
+RADAR.sort(key=lambda r: (r["id"][0], int(r["id"][1:])))
 err += [f"no lesson for {x}" for x in sorted(want - have)] + [f"lesson without a topic: {x}" for x in have - want if x[0] == "t"]
 err += [f"slot lesson {s['lesson']}" for s in S["slots"] if s.get("lesson") and s["lesson"] not in have]
 js = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

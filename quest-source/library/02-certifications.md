@@ -32,11 +32,29 @@ So take **few, well-known** ones, and spend the rest of the time building. A res
 
 **How sure is this?** The counts come from [Axial Search](https://axialsearch.com), [Square1 AI](https://square1ai.com) and [CertDemand](https://certdemand.com), mostly for the United States. Counts move a lot from month to month, and I found no solid count for India. Before you pay for any exam, search its name on LinkedIn and Naukri for the city you want.
 
-**Free badges for spare evenings:** Hugging Face Agents Course, Databricks AI Agent Fundamentals, Oracle Agentic AI Foundations.
+## Certificates that build skill
+
+Few job ads name these, so don't expect them to get you an interview by themselves. They're worth it for two other reasons: the makers of the tools teach you, and you finish with something to show. The **Certificates** tab tracks them.
+
+| Certificate | Time | Why it helps you | When |
+|---|---|---|---|
+| **Pick:** [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction), Hugging Face | 3 to 4 hours a week, about 4 weeks | Three agent frameworks and a final challenge | Level 8 |
+| **Pick:** [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api), Anthropic | About 9 hours | Prompts, tools, search and agents | Level 5 |
+| **Pick:** [MCP Course](https://huggingface.co/learn/mcp-course/en/unit0/introduction), Hugging Face | 3 to 4 hours a week, about 4 weeks | Feeds your flagship project | Level 8 |
+| [MCP, advanced topics](https://academy.claude.com/courses/model-context-protocol-advanced-topics), Anthropic | 1.5 hours | From the company that created MCP | Level 8 |
+| [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action), Anthropic | 1 hour | Working with a coding agent | Level 1 |
+| [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals), Anthropic | 1 hour | An eval that runs in CI | Level 7 |
+| [Context Course](https://huggingface.co/learn/context-course/unit0/introduction), Hugging Face | 2 to 3 hours a unit | Skills, plugins and sub-agents | Level 5 |
+
+**On LinkedIn,** put them under *Licenses and certifications*, but link the project you built beside each one. The project is what people click.
+
+**They overlap with your lessons.** If a unit covers something you've already proved, take its quiz and move on.
+
+**Also free:** Databricks AI Agent Fundamentals and Oracle Agentic AI Foundations.
 
 ## If you see older advice
 
-1. **Claude Certified Developer isn't fully free.** The learning is. The exam costs **$125**, runs 120 minutes and needs 720 out of 1,000. Published guides say you must belong to a **Claude Partner Network** organisation and register with its email. One guide says any company can join the network for free, but approval takes time. So: do the free courses now, and plan the exam only if your employer or college qualifies.
+1. **Claude Certified Developer isn't fully free.** The learning is. The exam costs **$125**, runs 120 minutes and needs 720 out of 1,000. You must work for a **Claude Partner Network** organisation and register with its email, as [Pearson's page](https://www.pearsonvue.com/us/en/anthropic.html) also says. People studying alone can't register yet. [Masai's guide](https://www.masaischool.com/resources/claude-certification-eligibility-and-fees), checked on 25 December 2026, says Infosys, TCS and Wipro have announced large programmes. So do the courses now, and ask your employer about the exam.
 2. **AWS Machine Learning Specialty is gone.** The last exam day was 31 March 2026. Ignore older advice about it.
 3. **Azure DP-100 and AI-102 are gone.** They retired in June 2026. **AI-300** and **AI-103** replaced them. AI-900 became AI-901.
 4. **AWS ML Engineer Associate is changing right now.** The old version (MLA-C01) is ending, with 13 January 2027 shown as its last day, although AWS's page gives conflicting dates for English. Study for the **new version (C02)**.
@@ -45,8 +63,8 @@ So take **few, well-known** ones, and spend the rest of the time building. A res
 
 | Name | What you get | Notes |
 |---|---|---|
-| [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction), Hugging Face | Free certificate | **Best free starting point.** Needs basic Python |
-| [Claude courses](https://anthropic.skilljar.com/), Anthropic | Free, completion certificates | Includes Introduction to MCP |
+| [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction), Hugging Face | Two free certificates | **Best free starting point.** Needs basic Python. No deadline |
+| [Claude courses](https://academy.claude.com/courses), Anthropic | Completion badges on most | The API, MCP, evals and Claude Code |
 | [Databricks AI Agent Fundamentals](https://www.databricks.com/resources/training/level-your-ai-agent-skills) | Free badge | About 90 minutes |
 | [Databricks Generative AI Fundamentals](https://www.databricks.com/resources/learn/training/generative-ai-fundamentals) | Free badge | Short |
 | [Introduction to LangGraph](https://academy.langchain.com/courses/intro-to-langgraph), LangChain Academy | Free course | Take it after the Hugging Face course |

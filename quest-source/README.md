@@ -1,6 +1,6 @@
 # The Climb
 
-A study game: 12 levels, 164 lessons, 7 projects and 2 exams between 1 January and 30 September 2027, plus a radar of 12 new things in 2027.
+A study game: 12 levels, 164 lessons, 7 projects and 2 exams between 1 January and 30 September 2027, plus a radar of 12 new things in 2027, 12 bonus lessons and a set of skill certificates.
 
 **Play it:** https://gatikg.github.io/ai-mlops-2027-tracker/quest/
 
@@ -11,7 +11,7 @@ A study game: 12 levels, 164 lessons, 7 projects and 2 exams between 1 January a
 | `plan/events.json` | Hackathons and competitions, with deadlines in Indian time |
 | `plan/event-rules.json` | How to choose, and which project an event can count towards |
 | `plan/coverage.json` | What employers and exams ask for, matched to topics |
-| `lessons/` | One lesson per topic (`01.md` to `12.md`), the 2027 radar (`N.md`) and outside sources (`sources.json`) |
+| `lessons/` | One lesson per topic (`01.md` to `12.md`), the 2027 radar (`N.md`), bonus lessons (`X.md`) and outside sources (`sources.json`) |
 | `library/` | The reading pages, interview questions and starter code |
 | `template.html` | The site's design and behaviour |
 

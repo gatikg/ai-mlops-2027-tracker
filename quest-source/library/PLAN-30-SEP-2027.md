@@ -60,6 +60,8 @@ They don't fit inside 9.5 hours a week. Take one when you're ahead, on holiday, 
 | PL-300: Power BI Data Analyst | 30 | Priced by country | Level 4 |
 | AI-500: Multi-Agent AI Solutions Expert | 40 | Priced by country | AI-103, which it requires |
 | AWS Generative AI Developer Professional | 70 | $300 | Level 10 |
+| Claude Certified Developer, Foundations | 25 | $125. Valid for 12 months | Level 10 |
+| NVIDIA Agentic AI Professional | 35 | $200. Valid for two years | Level 10 |
 | AWS ML Engineer Associate, new version | 45 | $75 in beta. Final price not confirmed | Level 7 |
 | Databricks Generative AI Engineer Associate | 25 | $200 | Level 7 |
 | AI-300: Azure MLOps Engineer | 30 | Priced by country | Level 7 |
@@ -72,6 +74,20 @@ They don't fit inside 9.5 hours a week. Take one when you're ahead, on holiday, 
 | Self-healing operations agent, with brakes | 45 | Free | Level 11 |
 | Real-time fraud system | 45 | Free | Level 4 |
 | Real-time voice assistant over all your projects | 45 | API use | Level 10 |
+
+## Skill certificates
+
+Short courses from the people who make the tools. Few job ads name them. They teach you something real and give you something to show, so take the picks beside the level they match.
+
+| Certificate | Hours, roughly | Cost | Fits level |
+|---|---|---|---|
+| **Pick.** [Hugging Face: AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | 16 | Free, with two free certificates | 8 |
+| **Pick.** [Claude: Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | 9 | Course with a completion badge. API use costs a little | 5 |
+| **Pick.** [Hugging Face: MCP Course](https://huggingface.co/learn/mcp-course/en/unit0/introduction) | 14 | Free, with two free certificates | 8 |
+| [Claude: MCP, advanced topics](https://academy.claude.com/courses/model-context-protocol-advanced-topics) | 2 | Course with a completion badge | 8 |
+| [Claude: Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) | 1 | Course with a completion badge | 1 |
+| [Claude: Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) | 1 | Course with a completion badge | 7 |
+| [Hugging Face: Context Course](https://huggingface.co/learn/context-course/unit0/introduction) | 15 | Certificates on your profile. Some agents need a paid key | 5 |
 
 ## Slots for new 2027 topics
 

@@ -646,5 +646,25 @@
 "vlastate": [
 "NVIDIA: state of robot VLA research",
 "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+],
+"skcluster": [
+"scikit-learn: clustering guide",
+"https://scikit-learn.org/stable/modules/clustering.html"
+],
+"w2vtf": [
+"TensorFlow: word2vec tutorial",
+"https://www.tensorflow.org/tutorials/text/word2vec"
+],
+"hfvision": [
+"Hugging Face: Computer Vision Course",
+"https://huggingface.co/learn/computer-vision-course/unit0/welcome/TableOfContents"
+],
+"gnn": [
+"Distill: A Gentle Introduction to Graph Neural Networks",
+"https://distill.pub/2021/gnn-intro/"
+],
+"nistdp": [
+"NIST SP 800-226: evaluating differential privacy",
+"https://csrc.nist.gov/pubs/sp/800/226/final"
 ]
 }

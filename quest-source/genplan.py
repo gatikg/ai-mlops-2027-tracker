@@ -19,7 +19,9 @@ o+=["","Levels 4 and 8 include a catch-up week, and the last week of level 12 is
 "## Bosses: the tough extras","",
 "They don't fit inside 9.5 hours a week. Take one when you're ahead, on holiday, or after September. **My four picks** are marked.","",
 "| Boss | Hours, roughly | Cost | Fight it after |","|---|---|---|---|"]
-for b in P['bosses']: o.append(f"| {'**Pick.** ' if b.get('pick') else ''}{b['title']} | {b['hours']} | {b['cost']} | {b['after']} |")
+for b in [x for x in P['bosses'] if x['kind']!='Skill']: o.append(f"| {'**Pick.** ' if b.get('pick') else ''}{b['title']} | {b['hours']} | {b['cost']} | {b['after']} |")
+o+=["","## Skill certificates","","Short courses from the people who make the tools. Few job ads name them. They teach you something real and give you something to show, so take the picks beside the level they match.","","| Certificate | Hours, roughly | Cost | Fits level |","|---|---|---|---|"]
+for b in [x for x in P['bosses'] if x['kind']=='Skill']: o.append(f"| {'**Pick.** ' if b.get('pick') else ''}[{b['title']}]({b['url']}) | {b['hours']} | {b['cost']} | {b['fits']} |")
 o+=["","## Slots for new 2027 topics","","Each level keeps 2.5 to 3 hours free for something new. A monthly check fills the next empty slot.","","| Level | Topic | What to do |","|---|---|---|"]
 for s in S['slots']: o.append(f"| {s['level']} | {s['title'] or 'Open'} | {s['do'] or 'Decided nearer the time'} |")
 o+=["","**The rules**","","1. Something new enters only if it's in several job posts, or a tool you use adopts it","2. It goes into an empty slot, or replaces a slot topic. It never changes a level","3. The one exception: if an exam is retired or renamed, its official replacement takes its place","",
