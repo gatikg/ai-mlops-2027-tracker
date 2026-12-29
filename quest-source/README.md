@@ -8,7 +8,8 @@ A study game: 12 levels, 7 projects and 3 exams between 1 January and 30 Septemb
 |---|---|
 | `plan/plan.json` | The locked levels, exams, bosses and small builds |
 | `plan/slots-2027.json` | One slot per level for new 2027 topics. Monthly updates fill these, never the levels |
-| `plan/events.json` | Hackathons and competitions, with rules for choosing |
+| `plan/events.json` | Hackathons and competitions, with deadlines in Indian time |
+| `plan/event-rules.json` | How to choose, and which project an event can count towards |
 | `plan/coverage.json` | What employers and exams ask for, matched to topics |
 | `library/` | The reading pages, interview questions and starter code |
 | `template.html` | The site's design and behaviour |

@@ -31,7 +31,7 @@ with P() as p:
         ok('10 answered' in g.inner_text('#cardn'),'cards')
         go('bosses');shot('bosses');go('ready');shot('Fready');go('library');shot('library');go('rag');shot('rag')
         go('applications');g.fill('[name=c]','<img src=x onerror=boom()>');g.fill('[name=r]','ML engineer');g.click('#addapp button');ok(g.locator('#apps img').count()==0 and g.locator('#apps .row').count()==1,'app row')
-        go('hackathons');g.fill('#addev [name=n]','<b>Cup');g.click('#addev button');g.select_option('#myev select','Submitted');shot('hack');go('climb');ok('160 m' in g.inner_text('#rank'),'event metres '+g.inner_text('#rank'))
+        go('hackathons');ok(g.locator('#events .row').count()>=3 and 'IST' in g.inner_text('#events'),'events');shot('Fevents');g.fill('#addev [name=n]','<b>Cup');g.click('#addev button');g.select_option('#myev select','Submitted');shot('hack');go('climb');ok('160 m' in g.inner_text('#rank'),'event metres '+g.inner_text('#rank'))
         go('backup');shot('backup')
         with g.expect_download() as d: g.click('#save')
         f='/tmp/b.json';d.value.save_as(f);g.click('#wipe');g.click('#wipe');go('climb');ok(g.inner_text('#alt')=='0','wipe')

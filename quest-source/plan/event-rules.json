@@ -1,0 +1,14 @@
+{
+ "rules": [
+  "Enter two or three this year, not every one. A weekend event costs about two normal weeks of study",
+  "Catch-up weeks are the best fit: 26 March to 1 April, and 25 June to 1 July",
+  "Enter with a project you're already building, so the work counts twice. Check that the rules allow existing work",
+  "Read the eligibility, ownership and AI-use rules on the official page before you register",
+  "Skip events in the two weeks before an exam"
+ ],
+ "links": {
+  "kaggle-petfinder-2027": "Could double as project 1 in level 3, which also needs a live ML app",
+  "nebius-2027": "Could give you a head start on project 3 or 4",
+  "twilio-voice-2027": "Overlaps levels 1 and 2, so expect to use a free weekend"
+ }
+}

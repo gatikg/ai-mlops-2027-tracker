@@ -78,6 +78,7 @@ def page(slug, name, file):
 # ---- checks on the plan
 P = json.loads((HERE / "plan/plan.json").read_text(encoding="utf-8")); S = json.loads((HERE / "plan/slots-2027.json").read_text(encoding="utf-8")); C = json.loads((HERE / "plan/coverage.json").read_text(encoding="utf-8"))
 E = json.loads((HERE / "plan/events.json").read_text(encoding="utf-8"))
+E |= json.loads((HERE / "plan/event-rules.json").read_text(encoding="utf-8"))
 slugs = set(SLUG.values()); names = {}; day = None; err = []
 for l in P["levels"]:
     a, b = dt.date.fromisoformat(l["start"]), dt.date.fromisoformat(l["end"])
@@ -98,7 +99,7 @@ for e in C["exams"]:
     for a in e["areas"]: err += [f"exam: {x}" for x in a[2] if x not in names]; a[2] = [names[x] for x in a[2] if x in names]
 for e in E["events"]:
     if not (e.get("id") and e.get("name") and str(e.get("url")).startswith("https://")): err.append(f"event: {e}")
-    if e.get("deadline"): dt.date.fromisoformat(e["deadline"])
+    if not dt.datetime.fromisoformat(e["due"]).tzinfo: err.append(f"no time zone: {e['name']}")
 if len({e["id"] for e in E["events"]}) != len(E["events"]): err.append("two events share an id")
 nav, pages, total = "", "", 0
 for group, items in SITE:
