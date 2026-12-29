@@ -1,0 +1,26 @@
+# The Climb
+
+A study game: 12 levels, 7 projects and 3 exams between 1 January and 30 September 2027.
+
+**Play it:** https://gatikg.github.io/ai-mlops-2027-tracker/quest/
+
+| File | What it holds |
+|---|---|
+| `plan/plan.json` | The locked levels, exams, bosses and small builds |
+| `plan/slots-2027.json` | One slot per level for new 2027 topics. Monthly updates fill these, never the levels |
+| `plan/events.json` | Hackathons and competitions, with rules for choosing |
+| `plan/coverage.json` | What employers and exams ask for, matched to topics |
+| `library/` | The reading pages, interview questions and starter code |
+| `template.html` | The site's design and behaviour |
+
+## Change something
+
+```sh
+pip install markdown playwright
+python quest-source/build.py   # writes quest/index.html, and stops if a link or topic is broken
+python quest-source/test.py    # needs Chrome. Set CHROME to its path if it isn't found
+```
+
+Don't edit `quest/index.html` by hand. The next build overwrites it.
+
+Progress is stored in your browser. Nothing is sent anywhere.

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Climb: AI, ML and MLOps by 30 September 2027</title>
+<meta name="description" content="A study game: 12 levels, 7 projects and 3 exams between January and September 2027.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23163f3b'/%3E%3Cpath d='M3 27 13 9l5 8 3-4 8 14z' fill='%23fff'/%3E%3Cpath d='M13 9V3l6 2-6 2z' fill='%23ff5a1f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e4eceb,#0d1f1e);--sheet:light-dark(#fff,#143130);--ink:light-dark(#0f2524,#edf5f3);--soft:light-dark(#4c6361,#a3bcb8);--line:light-dark(#c5d4d2,#2a4b49);--hot:#ff5a1f;--hotink:light-dark(#b83400,#ff9a70);--done:light-dark(#17756a,#5fd0bd);--code:light-dark(#eff4f3,#0c1d1c);
+--sky:light-dark(#bcd9da,#122e33);--r1:light-dark(#93bbbb,#1c444a);--r2:light-dark(#5d9090,#28595d);--r3:light-dark(#2d6462,#1a4644);--r4:light-dark(#163f3b,#0b2a28);--snow:light-dark(#fff,#d5e8e8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Barlow Semi Condensed",Barlow,sans-serif;font-weight:700;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px);margin:0 0 14px}h2{font-size:28px;margin:44px 0 12px}h3{font-size:21px;margin:0 0 6px;font-weight:600}
+p{margin:0 0 14px}a{color:var(--hotink);text-underline-offset:3px}
+button,input,select{font:inherit;color:inherit}
+button,.btn{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--sheet);border-radius:8px;padding:8px 16px;font-weight:600;text-decoration:none;color:var(--ink)}
+button:hover,.btn:hover{border-color:var(--ink)}button:disabled{opacity:.45;cursor:default}
+.hot{background:var(--hot);border-color:var(--hot);color:#1c0a02}
+input,select{min-height:44px;font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--sheet);padding:6px 12px;width:100%}
+input[type=checkbox]{appearance:none;flex:none;width:26px;min-height:26px;height:26px;padding:0;margin:0;border:2px solid var(--soft);border-radius:7px;cursor:pointer;display:grid;place-items:center}
+input[type=checkbox]:checked{background:var(--done);border-color:var(--done)}input[type=checkbox]:checked::after{content:"";width:6px;height:12px;border:solid var(--sheet);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.soft{color:var(--soft)}.num{font-variant-numeric:tabular-nums}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header>div{max-width:1200px;margin:auto;display:flex;align-items:center;gap:8px;padding:8px 20px}
+.logo{font:700 22px "Barlow Semi Condensed",sans-serif;color:var(--ink);text-decoration:none;margin-right:12px;white-space:nowrap;flex:none}
+nav{display:flex;gap:2px}nav a{padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+#q{max-width:230px;margin-left:auto}
+main{max-width:1200px;margin:auto;padding:24px 20px 80px;outline:0}
+/* map */
+#map{position:relative;border-radius:14px;overflow:hidden;background:var(--sky);height:clamp(420px,54vw,600px)}
+#map svg{position:absolute;inset:0;width:100%;height:100%}
+#map .words{position:absolute;left:28px;top:24px;max-width:430px;z-index:2}
+#map h1{margin:0 0 6px;font-size:clamp(56px,8vw,96px);line-height:.92}
+#map .words p{margin:0 0 4px;font-size:18px;font-weight:500}
+.camp{position:absolute;transform:translate(-50%,-50%);z-index:3;width:44px;height:44px;min-height:0;padding:0;border-radius:50%;background:var(--sheet);border:3px solid light-dark(#163f3b,#d5e8e8);font:700 18px "Barlow Semi Condensed",sans-serif;color:var(--ink);text-decoration:none;display:grid;place-items:center}
+.camp:hover{transform:translate(-50%,-50%) scale(1.12)}.camp.clear{background:var(--done);color:var(--sheet);border-color:var(--sheet)}.camp.now{background:var(--hot);border-color:var(--sheet);color:#1c0a02;width:52px;height:52px}
+.climber{transition:transform 1s cubic-bezier(.3,.7,.2,1)}
+.today{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:20px;margin-top:20px;align-items:start}
+.panel{background:var(--sheet);border-radius:14px;padding:22px 24px}.panel>h2:first-child{margin-top:0}
+.row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line)}.row:first-of-type{border-top:0}
+.row>div,.row>label{flex:1}.row label{cursor:pointer;display:block}.row b{font-weight:600;font-size:18px;display:block;line-height:1.3}.row .soft{display:block;font-size:16px}
+.row.on b{color:var(--soft);text-decoration:line-through;text-decoration-thickness:1px}
+.row .m{flex:none;font-weight:600;white-space:nowrap;color:var(--soft);font-size:15px;padding-top:3px}.row .m a{display:block;font-weight:500}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--done);border-radius:6px;transition:width .5s}.bar.h i{background:var(--hot)}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;height:92px;align-items:end;margin:14px 0 4px;text-align:center;font-size:14px;color:var(--soft)}
+.week div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:4px}.week i{display:block;background:var(--line);border-radius:4px;min-height:4px}.week .w i{background:var(--hot)}
+#clock{font:700 46px/1 "Barlow Semi Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.levels{display:grid;gap:0}.levels a{display:grid;grid-template-columns:44px 1fr 150px;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.levels a:hover b{text-decoration:underline}
+.levels .n{font:700 34px/1 "Barlow Semi Condensed",sans-serif}.levels b{font-size:20px;font-weight:600;display:block}
+.lvl{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(270px,1fr);gap:20px;align-items:start;margin-top:20px}.stackp{display:grid;gap:20px}
+.quote{font-size:21px;line-height:1.35;font-weight:500;margin:0 0 14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:20px}
+.boss{background:var(--sheet);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;gap:8px}.boss.pick{outline:3px solid var(--hot)}.boss.won{outline:3px solid var(--done)}.boss p{margin:0}.boss .row{border:0;padding:6px 0 0;margin-top:auto;align-items:center}
+.badges{display:flex;flex-wrap:wrap;gap:8px 20px}.badges span{display:flex;gap:8px;align-items:center}.badges span:not(.got){color:var(--soft)}
+.badges i{width:18px;height:18px;border:2px solid var(--soft);transform:rotate(45deg) scale(.75);border-radius:3px}.badges .got i{background:var(--hot);border-color:var(--hot)}
+#card{background:var(--sheet);border-radius:14px;padding:clamp(22px,5vw,48px);min-height:300px;display:flex;flex-direction:column}
+#card .q{font:600 clamp(26px,3.6vw,38px)/1.15 "Barlow Semi Condensed",sans-serif;margin:0 0 20px;max-width:24em}#card .a{max-width:66ch;font-size:18px}#card .ctl{margin-top:auto;padding-top:20px}
+.lib{columns:3 260px;column-gap:28px}.lib section{break-inside:avoid;margin:0 0 24px}.lib h2{margin:0 0 4px;font-size:22px}.lib ul{list-style:none;padding:0;margin:0}.lib a{display:block;padding:8px 0;color:var(--ink)}
+/* documents */
+.doc,.hits{background:var(--sheet);padding:clamp(20px,4vw,52px);border-radius:14px}.doc>*{max-width:70ch}.doc>.scroll,.doc>.code,.doc>h1{max-width:100%}
+.doc h2{margin-top:44px}.doc h3{margin:28px 0 8px}.doc ul,.doc ol{padding-left:24px;margin:0 0 18px}.doc li{margin:6px 0}.back{margin:0 0 8px}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}blockquote{margin:0 0 18px;padding:16px 20px;background:var(--code);border-radius:8px}blockquote p:last-child{margin:0}
+.scroll{overflow-x:auto;margin:0 0 22px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}th{border-bottom:2px solid var(--ink);font-weight:600}
+code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.86em;background:var(--code);padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+.code{position:relative;margin:0 0 20px}pre{overflow-x:auto;margin:0;padding:18px;background:var(--code);border-radius:8px;font-size:15px;line-height:1.5}pre code{background:none;padding:0;overflow-wrap:normal}.copy{position:absolute;top:6px;right:6px;font-size:15px;padding:4px 12px}
+.box{display:inline-block;width:15px;height:15px;border:1.5px solid var(--soft);border-radius:3px;margin-right:8px;vertical-align:-2px}li:has(>.box){list-style:none;margin-left:-22px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:600;line-height:1.4}details>div{padding:0 0 10px 20px}
+.toc a{display:inline-block;padding:6px 16px 6px 0}.hit{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.hit b{display:block;color:var(--hotink)}mark{background:var(--hot);color:#1c0a02;padding:0 2px}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,160%);background:var(--ink);color:var(--bg);padding:14px 22px;border-radius:10px;font-weight:600;z-index:20;visibility:hidden;transition:transform .35s,visibility .35s;max-width:calc(100vw - 32px)}#toast.on{visibility:visible;transform:translate(-50%,0)}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:19}
+form.add{display:grid;grid-template-columns:1fr 1fr 160px auto;gap:8px;margin:0 0 20px}
+@media(max-width:900px){.today,.lvl{grid-template-columns:minmax(0,1fr)}#q{max-width:none;margin:0}nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);justify-content:space-around;padding:6px 4px max(6px,env(safe-area-inset-bottom));z-index:9}nav a{padding:10px 8px;font-size:15px}main{padding:14px 12px 110px}#toast{bottom:84px}header>div{padding:8px 12px}form.add{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.row:has(select){flex-wrap:wrap}.row:has(select)>div{flex:1 0 100%}#map{height:640px}#map .words{left:18px;top:16px;right:18px}.camp{width:40px;height:40px;font-size:16px}.camp.now{width:46px;height:46px}.panel{padding:18px}.levels a{grid-template-columns:34px 1fr;gap:12px}.levels a>div:last-child{grid-column:2}.two{grid-template-columns:minmax(0,1fr)}
+pre{padding-top:56px}.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;color:var(--soft);font-size:15px}.stack td:first-child{font-weight:600}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div><a class="logo" href="#climb">The Climb</a>
+<nav aria-label="Main"><a href="#climb">Map</a><a href="#now">Level</a><a href="#cards">Cards</a><a href="#bosses">Bosses</a><a href="#ready">Ready?</a><a href="#library">Library</a></nav>
+<input id="q" type="search" placeholder="Search" aria-label="Search the library" autocomplete="off"></div></header>
+<main id="main" tabindex="-1">
+<section data-v="climb">
+ <div id="map"><div class="words"><h1 class="num"><span id="alt">0</span> m</h1><p id="rank"></p><p id="pace"></p></div></div>
+ <p class="soft" style="margin:12px 0 0">Tap a number to open its level. The flag is you. The white ring is where the calendar says you should be.</p>
+ <div class="today">
+  <div class="panel"><h2>Do this next</h2><div id="next"></div></div>
+  <div class="panel"><h2 id="weekt">This week</h2><div class="bar h"><i id="weekb"></i></div><div class="week" id="week" aria-hidden="true"></div><p id="streak" class="soft"></p>
+   <div id="clock" role="timer">45:00</div><div class="ctl"><button class="hot" id="go">Start</button><button data-t="25">25</button><button data-t="45">45</button><button data-t="90">90</button><button id="log">Log 30 min</button></div>
+   <p class="soft" id="clockn">Finished sessions add to your week.</p></div>
+ </div>
+ <h2>All 12 levels</h2><div class="panel levels" id="levels"></div>
+ <h2>Badges</h2><div class="panel badges" id="badges"></div>
+ <h2>More</h2><div class="ctl"><a class="btn" href="#slots">2027 topics</a><a class="btn" href="#hackathons">Hackathons</a><a class="btn" href="#applications">Job applications</a><a class="btn" href="#backup">Back up or move your progress</a></div>
+</section>
+<section data-v="level" hidden></section>
+<section data-v="cards" hidden><h1>Interview cards</h1><p id="cardn"></p><div class="ctl"><select id="deck" aria-label="Choose questions" style="max-width:320px"></select></div><div id="card"></div></section>
+<section data-v="bosses" hidden><h1>Bosses</h1><p style="max-width:66ch">Tough, optional, and too big for a normal week. Fight one when you're ahead, on holiday, or after September. The orange outlines are my picks. Two exams and two projects are plenty.</p><div class="two" id="boss"></div><h2>Ten small builds</h2><p>One to three days each. Good for a free weekend.</p><div class="panel" id="small"></div></section>
+<section data-v="ready" hidden><h1>Am I ready?</h1><p style="max-width:66ch">This fills in as you tick topics on the level pages.</p><h2>By role</h2><div class="panel" id="roles"></div><h2>What employers ask for</h2><p id="src" style="max-width:75ch"></p><div class="panel" id="demand"></div><h2>What your three exams ask for</h2><div class="panel" id="exams"></div></section>
+<section data-v="slots" hidden><h1>New topics for 2027</h1><p style="max-width:66ch">Each level keeps two and a half to three hours free for something new. New topics go here, so the 12 levels never change.</p><div class="panel" id="slotl"></div></section>
+<section data-v="applications" hidden><h1>Job applications</h1><p style="max-width:66ch">Starts on 1 October. This list stays in your browser and isn't on the public site.</p><form class="add" id="addapp"><input name="c" required placeholder="Company" aria-label="Company"><input name="r" required placeholder="Role" aria-label="Role"><select name="s" aria-label="Status"></select><button class="hot">Add</button></form><div class="panel" id="apps"></div></section>
+<section data-v="hackathons" hidden><h1>Hackathons and competitions</h1><p style="max-width:66ch">Entering, submitting and placing all earn extra metres. A finished entry is also a project, a post and a story for interviews.</p><h2 id="evh">Events to look at</h2><div class="panel" id="events"></div><h2>How to choose</h2><div class="panel"><ul id="evr" style="margin:0;padding-left:20px"></ul></div><h2>Your own list</h2><form class="add" id="addev"><input name="n" required placeholder="Event" aria-label="Event"><input name="u" type="url" placeholder="Link (optional)" aria-label="Link"><input name="d" type="date" aria-label="Deadline"><button class="hot">Add</button></form><div class="panel" id="myev"></div></section>
+<section data-v="backup" hidden><h1>Back up or move your progress</h1><p style="max-width:66ch">Your ticks live only in this browser. Your phone and laptop don't share them, and clearing browser data deletes them. Save a file now and then, and load it on the other device.</p><div class="ctl"><button class="hot" id="save">Save a backup file</button><label class="btn" tabindex="0">Load a backup file<input type="file" id="load" accept=".json" hidden></label><button id="old" hidden>Copy exams and applications from my first tracker</button></div><h2>Weekly goal</h2><p><label>Hours a week <input type="number" id="goal" min="1" max="60" step="0.5" style="max-width:120px"></label></p><h2>Start again</h2><p><button id="wipe">Delete all progress on this device</button></p></section>
+<section data-v="library" hidden><h1>Library</h1><p>Everything the levels link to, in plain words.</p><div class="lib">@@LIBRARY@@</div></section>
+<section class="hits" id="results" hidden aria-live="polite"></section>
+@@PAGES@@
+</main><div id="toast" role="status"></div><canvas id="snow" hidden></canvas>
+<script>
+{
+const P=@@PLAN@@,EV=@@EVENTS@@,SL=@@SLOTS@@.slots,C=@@COVER@@,$=i=>document.getElementById(i),KEY='climb2027_v1',TOP=8849;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),D=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)},fmt=s=>D(s).toLocaleDateString('en-GB',{day:'numeric',month:'long'});
+const blank=()=>({done:{},hours:{},cards:{},res:{},ev:{},comps:[],apps:[],goal:P.hoursPerWeek,cleared:{}});
+let st=blank(),canSave=true;
+const clean=o=>{const b=blank();if(!o||typeof o!=='object')return b;for(const k in b)if(o[k]!=null&&typeof o[k]===typeof b[k]&&Array.isArray(o[k])===Array.isArray(b[k]))b[k]=o[k];
+ b.goal=Math.min(60,Math.max(1,+b.goal||P.hoursPerWeek));for(const k in b.hours){const v=+b.hours[k];v>0?b.hours[k]=v:delete b.hours[k]}return b};
+try{st=clean(JSON.parse(localStorage.getItem(KEY)))}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{canSave=false;toast("This browser won't save your progress. Download a backup before you close it.")}};
+// every tickable thing on the main path; core=counts to the summit
+const items=[],byId={};
+P.levels.forEach(l=>{const add=(id,w,core,kind,title,sub,page)=>{const x={id,w,core,kind,title,sub,page,l:l.n};items.push(x);byId[id]=x};
+ l.topics.forEach(t=>{add(t.id,{must:3,should:2,know:1}[t.need],t.need==='must','topic',t.name,t.can,t.page);byId[t.id].t=t});
+ l.build.steps.forEach((s,i)=>add(`${l.build.id}-${i+1}`,5,true,'build',s,l.build.title,l.build.page));
+ add(l.build.id+'-r',6,true,'build','Publish it with measured results',l.build.measure,l.build.page);
+ if(l.exam)add(l.exam.id,30,true,'exam','Pass '+l.exam.code,l.exam.name);
+ add('g'+l.n,5,true,'extra',l.github,'GitHub','github');add('l'+l.n,3,true,'extra','Post about it on LinkedIn',l.post,'linkedin');add('s'+l.n,2,false,'slot',SL[l.n-1].title||'Try one new 2027 topic',SL[l.n-1].do||'Nothing chosen yet','coming-2027')});
+P.bosses.forEach(b=>byId[b.id]={id:b.id,w:Math.max(6,b.hours/2.5),core:false,title:b.title});P.small.forEach((s,i)=>byId['m'+(i+1)]={id:'m'+(i+1),w:3,core:false,title:s});
+const TW=items.filter(x=>x.core).reduce((a,x)=>a+x.w,0),metres=x=>x.w/TW*TOP,m=x=>'+'+Math.max(1,Math.round(metres(x)))+' m';
+const evs=['Not entered','Entered','Submitted','Placed or won'],evM=[0,40,120,300],compM=()=>[...EV.events.map(e=>st.ev[e.id]),...st.comps.map(c=>c.s)].reduce((a,s)=>a+(evM[evs.indexOf(s)]||0),0);
+const alt=()=>{const a=items.filter(x=>x.core&&st.done[x.id]).reduce((a,x)=>a+metres(x),0);return Math.round(a)},extra=()=>Math.round(Object.values(byId).filter(x=>!x.core&&st.done[x.id]).reduce((a,x)=>a+metres(x),0)+compM());
+const part=l=>{const c=items.filter(x=>x.l===l.n&&x.core),t=c.reduce((a,x)=>a+x.w,0);return c.filter(x=>st.done[x.id]).reduce((a,x)=>a+x.w,0)/t},clear=l=>part(l)>.9999,current=()=>P.levels.find(l=>!clear(l))||P.levels[11];
+const cum=[0];P.levels.forEach(l=>cum.push(cum.at(-1)+items.filter(x=>x.l===l.n&&x.core).reduce((a,x)=>a+metres(x),0)));
+const ranks=[[0,'At base camp'],[600,'Trail walker'],[1500,'Hiker'],[2600,'Scrambler'],[3800,'Climber'],[5000,'Mountaineer'],[6200,'Expedition lead'],[7500,'In the high camps'],[8849,'On the summit']];
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())},days=(a,b)=>Math.round((b-a)/864e5);
+const expected=()=>{const t=today();let a=0;P.levels.forEach((l,i)=>{const s=D(l.start),e=D(l.end),f=Math.min(1,Math.max(0,days(s,t)/(days(s,e)+1)));a+=f*(cum[i+1]-cum[i])});return a};
+function pace(){const t=today(),s=D(P.levels[0].start);if(t<s)return`The climb starts on ${fmt(P.levels[0].start)}`;
+ const a=alt();if(a>=TOP)return'You made it';let when=D(P.levels[11].end);for(let i=0;i<12;i++)if(a<cum[i+1]-.5){const l=P.levels[i],f=(a-cum[i])/(cum[i+1]-cum[i]);when=D(l.start);when.setDate(when.getDate()+Math.round(f*(days(D(l.start),D(l.end))+1)));break}
+ const d=days(t,when),left=Math.max(0,days(t,D('2027-10-01')));return(d>2?`${d} days ahead`:d<-2?`${-d} days behind`:'Right on pace')+`, ${left} days to go`}
+let tt;function toast(s){const e=$('toast');e.textContent=s;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),3200)}
+function snow(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=$('snow'),x=c.getContext('2d');c.hidden=false;c.width=innerWidth;c.height=innerHeight;const col=['#ff5a1f','#5fd0bd','#ffffff','#17756a'],p=Array.from({length:130},()=>({x:Math.random()*c.width,y:-Math.random()*c.height*.6,v:3+Math.random()*4,s:5+Math.random()*7,c:col[Math.random()*4|0],r:Math.random()*6}));let n=0;(function f(){x.clearRect(0,0,c.width,c.height);p.forEach(o=>{o.y+=o.v;o.x+=Math.sin(o.r+=.05);x.save();x.translate(o.x,o.y);x.rotate(o.r);x.fillStyle=o.c;x.fillRect(-o.s/2,-o.s/4,o.s,o.s/2);x.restore()});n++<190?requestAnimationFrame(f):c.hidden=true})()}
+function tick(id,on){const x=byId[id],was=x.l&&clear(P.levels[x.l-1]);if(on)st.done[id]=iso(new Date());else delete st.done[id];
+ if(x.l){const l=P.levels[x.l-1],now=clear(l);if(!was&&now){st.cleared[l.n]=iso(new Date());snow();toast(`Level ${l.n} cleared. Badge earned: ${l.badge}`)}else if(on)toast(`${m(x)} ${x.core?'':'extra '}for "${x.title.length>50?x.title.slice(0,48)+'…':x.title}"`);if(!now)delete st.cleared[l.n]}
+ else if(on){snow();toast(`${m(x)} extra. ${x.title}`)}save();if(alt()>=TOP&&on&&x.core){snow();toast('8,849 m. You are on the summit.')}}
+const row=(x,sub,link)=>`<div class="row ${st.done[x.id]?'on':''}"><input type="checkbox" id="i-${x.id}" data-id="${x.id}" ${st.done[x.id]?'checked':''}><label for="i-${x.id}"><b>${esc(x.title)}</b><span class="soft">${esc(sub??x.sub)}</span></label><div class="m">${m(x)}${link!==0&&x.page?`<a href="#${x.page}" aria-label="Read about ${esc(x.title)}">Read</a>`:''}</div></div>`;
+// ---------- map
+const WIDE={w:1200,h:600,p:[[70,556],[170,528],[285,538],[388,500],[330,446],[455,420],[575,446],[668,392],[602,334],[712,292],[812,312],[846,226],[930,92]]},TALL={w:390,h:640,p:[[34,612],[104,592],[190,606],[288,588],[340,536],[250,508],[150,520],[82,470],[168,428],[272,440],[318,376],[236,340],[262,216]]};
+let shape=null;
+function map(){const box=$('map');if(!box.clientWidth)return;const G=box.clientWidth<620?TALL:WIDE,W=G.w,H=G.h,p=G.p;
+ const path=p.reduce((s,q,i)=>{if(!i)return`M${q}`;const a=p[i-2]||p[i-1],b=p[i-1],c=q,d=p[i+1]||q;return s+`C${b[0]+(c[0]-a[0])/6},${b[1]+(c[1]-a[1])/6} ${c[0]-(d[0]-b[0])/6},${c[1]-(d[1]-b[1])/6} ${c}`},'');
+ const wide=G===WIDE,art=wide?`<circle cx="1080" cy="120" r="46" fill="var(--hot)"/><path d="M0 420 130 330 240 380 390 250 520 340 640 230 760 320 900 200 1040 300 1200 210V600H0z" fill="var(--r1)"/><path d="M380 600 560 400 640 420 760 250 800 262 930 86 985 176 1012 168 1120 330 1200 390V600z" fill="var(--r2)"/><path d="M930 86 985 176 1012 168 1062 243 1010 232 978 262 944 214 906 246 872 214 838 210z" fill="var(--snow)"/><path d="M0 500 150 452 300 478 470 380 610 420 720 330 860 400 1000 360 1200 470V600H0z" fill="var(--r3)" opacity=".82"/><path d="M0 570 210 512 420 548 640 484 860 540 1040 500 1200 540V600H0z" fill="var(--r4)"/>`:`<circle cx="336" cy="214" r="28" fill="var(--hot)"/><path d="M0 400 70 330 130 372 200 290 390 380V640H0z" fill="var(--r1)"/><path d="M40 640 130 400 168 410 262 210 300 290 320 284 390 420V640z" fill="var(--r2)"/><path d="M262 210 300 290 320 284 346 334 312 320 290 346 262 312 240 338 216 308z" fill="var(--snow)"/><path d="M0 500 90 440 180 474 290 400 390 460V640H0z" fill="var(--r3)" opacity=".82"/><path d="M0 590 110 556 230 580 390 540V640H0z" fill="var(--r4)"/>`;
+ let s=box.querySelector('svg');if(shape!==G){s?.remove();box.querySelectorAll('.camp').forEach(e=>e.remove());shape=G;
+  box.insertAdjacentHTML('beforeend',`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${art}<path d="${path}" fill="none" stroke="var(--snow)" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/><path class="walk" d="${path}" fill="none" stroke="var(--hot)" stroke-width="7" stroke-linecap="round"/><g class="ghost"><circle r="9" fill="none" stroke="var(--snow)" stroke-width="3"/></g><g class="climber"><path d="M0-6V-42" stroke="var(--snow)" stroke-width="4" stroke-linecap="round"/><path d="M2-42 28-34 2-24z" fill="var(--hot)" stroke="var(--snow)" stroke-width="2"/></g></svg>`);
+  P.levels.forEach((l,i)=>{const a=document.createElement('a');a.className='camp';a.href='#level-'+l.n;a.textContent=l.n;a.title=`Level ${l.n}: ${l.name}`;a.setAttribute('aria-label',a.title);a.style.left=p[i+1][0]/W*100+'%';a.style.top=p[i+1][1]/H*100+'%';box.append(a)});s=box.querySelector('svg')}
+ const walk=s.querySelector('.walk'),L=walk.getTotalLength();
+ if(!G.at){G.at=p.map(q=>{let b=0,bd=1e9;for(let i=0;i<=600;i++){const z=walk.getPointAtLength(L*i/600),d=(z.x-q[0])**2+(z.y-q[1])**2;if(d<bd){bd=d;b=L*i/600}}return b})}
+ const len=a=>{for(let i=0;i<12;i++)if(a<cum[i+1])return G.at[i]+(G.at[i+1]-G.at[i])*(a-cum[i])/(cum[i+1]-cum[i]);return G.at[12]};
+ const here=len(alt()),pt=walk.getPointAtLength(here),gp=walk.getPointAtLength(len(expected()));walk.setAttribute('stroke-dasharray',`${here} ${L*2}`);walk.style.opacity=here?1:0;s.querySelector('.climber').style.transform=`translate(${pt.x}px,${pt.y}px)`;s.querySelector('.ghost').setAttribute('transform',`translate(${gp.x},${gp.y})`);
+ const cur=current().n;box.querySelectorAll('.camp').forEach((e,i)=>{e.classList.toggle('clear',clear(P.levels[i]));e.classList.toggle('now',i+1===cur&&!clear(P.levels[i]))})}
+// ---------- home
+const monday=d=>{const x=new Date(d);x.setDate(x.getDate()-(x.getDay()+6)%7);return x},weekSum=mo=>{let s=0;for(let i=0;i<7;i++){const d=new Date(mo);d.setDate(d.getDate()+i);s+=st.hours[iso(d)]||0}return s};
+function home(){const a=alt(),e=extra();$('alt').textContent=a.toLocaleString('en-GB');$('rank').textContent=ranks.filter(r=>a>=r[0]).at(-1)[1]+(e?`, plus ${e.toLocaleString('en-GB')} m on side peaks`:`, of ${TOP.toLocaleString('en-GB')} m`);$('pace').textContent=pace();map();
+ const l=current(),open=items.filter(x=>x.l===l.n&&!st.done[x.id]&&x.core),pick=[open.find(x=>x.kind==='topic'),open.find(x=>x.kind==='build'),open.find(x=>x.kind==='exam')||open.find(x=>x.kind==='extra')].filter(Boolean),due=deck('due').length;
+ $('next').innerHTML=(pick.length?pick.map(x=>row(x,x.kind==='topic'?`Topic. You can: ${low(x.sub)}`:x.kind==='build'?`Project step, for "${x.sub}"`:x.sub)).join(''):'<p>Everything on the main path is done. Pick a boss.</p>')+`<div class="ctl" style="margin-top:18px"><a class="btn hot" href="#level-${l.n}">Open level ${l.n}</a><a class="btn" href="#cards">${due?`Answer ${Math.min(due,10)} cards`:'Practise cards'}</a></div>`;
+ const mo=monday(today()),w=weekSum(mo);$('weekt').textContent=`${+w.toFixed(1)} of ${st.goal} hours this week`;$('weekb').style.width=Math.min(100,w/st.goal*100)+'%';
+ $('week').innerHTML='MTWTFSS'.split('').map((c,i)=>{const d=new Date(mo);d.setDate(d.getDate()+i);const h=st.hours[iso(d)]||0;return`<div class="${h?'w':''}"><i style="height:${Math.min(62,h/3*62)}px"></i>${c}</div>`}).join('');
+ let n=0,x=new Date(mo);if(w>=st.goal)n++;for(;;){x.setDate(x.getDate()-7);if(weekSum(x)>=st.goal)n++;else break}
+ $('streak').textContent=n?`${n} ${n===1?'week':'weeks'} in a row at your goal`:'Hit your weekly goal to start a streak. Days off are fine.';
+ $('levels').innerHTML=P.levels.map(l=>{const q=part(l);return`<a href="#level-${l.n}"><span class="n">${l.n}</span><span><b>${esc(l.name)}</b><span class="soft">${fmt(l.start)} to ${fmt(l.end)}${l.exam?`, with the ${l.exam.code} exam`:''}</span></span><div><div class="bar"><i style="width:${q*100}%"></i></div><span class="soft">${clear(l)?'Cleared':Math.round(q*100)+'%'}</span></div></a>`}).join('');
+ $('badges').innerHTML=P.levels.map(l=>`<span class="${clear(l)?'got':''}"><i></i>${esc(l.badge)}</span>`).join('')+P.bosses.filter(b=>st.done[b.id]).map(b=>`<span class="got"><i></i>${esc(b.title.split(':')[0])}</span>`).join('')}
+const low=s=>/^[A-Z][a-z]/.test(s)?s[0].toLowerCase()+s.slice(1):s;
+// ---------- level
+const V=n=>document.querySelector(`[data-v="${n}"]`);
+function level(n){const l=P.levels[n-1],b=l.build,s=SL[n-1],T=k=>l.topics.filter(t=>t.need===k).map(t=>row(byId[t.id])).join(''),post=l.post,h=l.hours;
+ V('level').innerHTML=`<h1>Level ${n}: ${esc(l.name)}</h1><p class="quote" style="max-width:36em">${esc(l.goal)}</p><p>${fmt(l.start)} to ${fmt(l.end)}. About ${h.learn} hours learning, ${h.build} building, ${h.drill} on interview cards${h.exam?`, ${h.exam} on exam practice`:''} and ${h.slot} on a new topic.</p><div class="bar"><i style="width:${part(l)*100}%"></i></div>
+ <div class="lvl"><div class="stackp"><div class="panel"><h2>Topics</h2><p>Try the test under each topic first. If you pass, tick it and move on.</p>${T('must')}</div>${T('should')||T('know')?`<div class="panel"><h2>Good to have</h2><p>Not needed to clear the level. Skip these first when you're behind.</p>${T('should')}${T('know')}</div>`:''}</div>
+ <div class="stackp"><div class="panel"><h2>${esc(b.title)}</h2><p>${esc(b.why)} <a href="#${b.page}">Read the brief</a></p>${b.steps.map((_,i)=>row(byId[`${b.id}-${i+1}`],'',0)).join('')}${row(byId[b.id+'-r'],'Measure: '+low(b.measure),0)}<p style="margin:14px 0 0"><label>Your best number<input data-res="${b.id}" value="${esc(st.res[b.id])}" placeholder="Such as: p95 delay 420 ms, down from 900"></label></p></div>
+ ${l.exam?`<div class="panel"><h2>Exam by ${fmt(l.exam.by)}</h2>${row(byId[l.exam.id])}<p>${esc(l.exam.note)}</p><a href="${l.exam.url}" target="_blank" rel="noopener">Official skills list</a></div>`:''}
+ <div class="panel"><h2>Show it</h2>${row(byId['g'+n],'')}${row(byId['l'+n],'Fill the brackets with your own numbers')}<p class="quote">${esc(post)}</p><button data-copy="${esc(post)}">Copy the first line</button></div>
+ <div class="panel"><h2>New for 2027</h2>${row(byId['s'+n],s.title?`${s.do}. ${s.why}`:'Open. A monthly check fills this nearer the time')}</div></div></div>
+ <div class="ctl" style="justify-content:space-between;margin-top:24px">${n>1?`<a class="btn" href="#level-${n-1}">Level ${n-1}</a>`:'<span></span>'}${n<12?`<a class="btn" href="#level-${n+1}">Level ${n+1}</a>`:''}</div>`}
+// ---------- cards
+const Q=[...document.querySelectorAll('details[data-c]')].map(d=>({id:d.dataset.c,deck:d.closest('[data-p]').dataset.p,q:d.querySelector('summary').innerHTML.replace(/^\d+\.\s*/,''),a:d.querySelector('div').innerHTML})),wait=[0,1,3,7,16,35];
+const decks={};Q.forEach(c=>decks[c.deck]=document.querySelector(`.lib a[href="#${c.deck}"]`).textContent);
+const deck=k=>{const t=iso(new Date());return k==='due'?Q.filter(c=>st.cards[c.id]&&st.cards[c.id].d<=t):Q.filter(c=>c.deck===k&&!(st.cards[c.id]&&st.cards[c.id].d>t))};
+let card=null,shown=false,ans=0,last=null;
+$('deck').innerHTML='<option value="auto">Due today, then new ones for my level</option>'+Object.entries(decks).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join('');
+const fit=[['questions-code'],['questions-ml'],['questions-mlops','questions-cloud'],['questions-code','questions-mlops'],['questions-llm-rag'],['questions-llm-rag'],['questions-llm-rag','questions-deep'],['questions-agents'],['questions-deep','questions-agents'],['questions-agents','questions-cloud'],['questions-deep','questions-mlops'],Object.keys(decks)];
+function draw(){const k=$('deck').value;let a;if(k==='auto'){a=deck('due');if(!a.length)a=fit[current().n-1].flatMap(deck).filter(c=>!st.cards[c.id]);if(!a.length)a=Object.keys(decks).flatMap(deck)}else a=deck(k);if(a.length>1)a=a.filter(c=>c.id!==last);card=a[Math.random()*a.length|0]||null;shown=false;face()}
+function face(){const known=Q.filter(c=>(st.cards[c.id]?.b||0)>=3).length;$('cardn').textContent=`${known} of ${Q.length} known well. ${ans?`${ans} answered in this sitting.`:'Say your answer aloud before you look.'}`;
+ $('card').innerHTML=card?`<p class="soft">${esc(decks[card.deck])}</p><div class="q">${card.q}</div>${shown?`<div class="a">${card.a}</div><div class="ctl"><button data-g="0">Didn't know it</button><button data-g="1">Nearly</button><button class="hot" data-g="2">Knew it</button></div>`:'<div class="ctl"><button class="hot" data-g="show">Show the answer</button></div>'}`:'<div class="q">Nothing left here today</div><p>Choose another set, or come back tomorrow.</p>'}
+$('deck').onchange=draw;$('card').onclick=e=>{const g=e.target.dataset.g;if(g==null)return;if(g==='show'){shown=true;face();$('card').querySelector('.hot').focus({preventScroll:true});return}
+ const o=st.cards[card.id]||{b:0},b=g==='2'?Math.min(5,o.b+1):g==='1'?Math.max(1,o.b):0,d=today();d.setDate(d.getDate()+(b?wait[b]:0));st.cards[card.id]={b,d:iso(d)};last=card.id;ans++;save();draw();$('card').querySelector('button')?.focus({preventScroll:true});if(ans===10)toast('Ten cards done. That is a good session.')};
+// ---------- bosses, readiness, slots, applications
+function bosses(){$('boss').innerHTML=P.bosses.map(b=>`<div class="boss ${b.pick?'pick':''} ${st.done[b.id]?'won':''}"><h3>${esc(b.title)}</h3><p>${esc(b.why)}</p><p class="soft">${b.kind}, about ${b.hours} hours. ${esc(b.cost)}. Fight it after: ${esc(low(b.after))}</p>${b.url?`<a href="${b.url}" target="_blank" rel="noopener">Exam details</a>`:`<a href="#${b.page}">Read the brief</a>`}<div class="row"><input type="checkbox" id="i-${b.id}" data-id="${b.id}" ${st.done[b.id]?'checked':''}><label for="i-${b.id}">Beaten</label><div class="m">${m(byId[b.id])}</div></div></div>`).join('');
+ $('small').innerHTML=P.small.map((s,i)=>row(byId['m'+(i+1)],'')).join('')}
+const lv=id=>byId[id].l,links=a=>[...new Set(a.map(lv))].sort((x,y)=>x-y).map(n=>`<a href="#level-${n}">level ${n}</a>`).join(', '),pct=a=>a.filter(i=>st.done[i]).length/a.length*100;
+function ready(){const R={A:'AI engineer',M:'ML engineer',O:'MLOps and cloud engineer',S:'Data scientist',N:'Data analyst',E:'Data engineer'},T=items.filter(x=>x.t&&x.t.need!=='know');
+ $('roles').innerHTML=Object.entries(R).map(([k,v])=>{const a=T.filter(x=>x.t.roles==='*'||x.t.roles.includes(k)).map(x=>x.id),n=a.filter(i=>st.done[i]).length;return`<div class="row"><div><b>${v}</b><div class="bar"><i style="width:${n/a.length*100}%"></i></div></div><span class="m">${n} of ${a.length} topics</span></div>`}).join('');
+ $('src').innerHTML='Checked on 29 December 2026 against three sources. '+C.sources.map(s=>`<b>${s.key}</b>: ${s.url?`<a href="${s.url}" target="_blank" rel="noopener">${esc(s.text)}</a>`:esc(s.text)}`).join('. ')+'.';
+ const line=(t,ev,ids,note)=>`<div class="row"><div><b>${esc(t)}</b><span class="soft">${esc(ev)}. In ${links(ids)}${note?'. '+esc(note):''}</span></div><span class="m">${Math.round(pct(ids))}%</span></div>`;
+ $('demand').innerHTML=C.demand.map(d=>line(...d)).join('');
+ $('exams').innerHTML=C.exams.map(e=>`<h3 style="margin-top:18px">${e.code}, in level ${e.level}</h3>`+e.areas.map(a=>line(a[0],a[1]+' of the exam',a[2],a[3])).join('')).join('')}
+function slots(){$('slotl').innerHTML=SL.map((s,i)=>row(byId['s'+(i+1)],`Level ${s.level}. `+(s.title?`${s.do}. ${s.why}`:'Open. A monthly check fills this nearer the time'),0)).join('')}
+const stat=['To apply','Applied','Referral asked','Interviewing','Offer','Closed'];document.querySelector('#addapp select').innerHTML=stat.map(s=>`<option>${s}</option>`).join('');
+function apps(){$('apps').innerHTML=st.apps.length?st.apps.map((a,i)=>`<div class="row"><div><b>${esc(a.c)}</b><span class="soft">${esc(a.r)}, added ${/^\d{4}-\d\d-\d\d$/.test(a.d)?fmt(a.d):''}</span></div><select data-app="${i}" style="width:160px" aria-label="Status for ${esc(a.c)}">${stat.map(s=>`<option ${s===a.s?'selected':''}>${s}</option>`).join('')}</select><button data-del="${i}">Remove</button></div>`).join(''):'<p style="margin:0">Nothing here yet.</p>'}
+$('addapp').onsubmit=e=>{e.preventDefault();const f=e.target;st.apps.unshift({c:f.c.value.trim(),r:f.r.value.trim(),s:f.s.value,d:iso(new Date())});f.reset();save();apps()};
+const evRow=(t,sub,url,s,key,del)=>`<div class="row"><div><b>${esc(t)}</b><span class="soft">${esc(sub)}</span>${/^https?:/.test(url||'')?`<a href="${esc(url)}" target="_blank" rel="noopener">Official page</a>`:''}</div><select data-ev="${esc(key)}" style="width:160px" aria-label="Status for ${esc(t)}">${evs.map(o=>`<option ${o===(s||evs[0])?'selected':''}>${o}</option>`).join('')}</select>${del?`<button data-delev="${esc(key.slice(1))}">Remove</button>`:''}</div>`;
+function hack(){const t=iso(new Date()),live=EV.events.filter(e=>!e.deadline||e.deadline>=t||st.ev[e.id]);
+ $('events').innerHTML=live.length?live.map(e=>evRow(e.name,[e.deadline?`Register by ${fmt(e.deadline)}`:'',e.dates,e.eligible,e.why].filter(Boolean).join('. '),e.url,st.ev[e.id],e.id)).join(''):'<p style="margin:0">None listed yet. Events you can enter will appear here once their rules are checked.</p>';
+ $('evr').innerHTML=EV.rules.map(x=>`<li>${esc(x)}</li>`).join('');$('myev').innerHTML=st.comps.length?st.comps.map((c,i)=>evRow(c.n,/^\d{4}-\d\d-\d\d$/.test(c.d)?'Deadline '+fmt(c.d):'No deadline set',c.u,c.s,'#'+i,1)).join(''):'<p style="margin:0">Add anything you find yourself.</p>'}
+$('addev').onsubmit=e=>{e.preventDefault();const f=e.target;st.comps.push({n:f.n.value.trim(),u:f.u.value,d:f.d.value,s:evs[0]});f.reset();save();hack()};
+// ---------- timer
+let len=45,left=2700,end=0,run=null;const clock=()=>$('clock').textContent=`${String(Math.floor(left/60)).padStart(2,'0')}:${String(left%60).padStart(2,'0')}`;
+const addH=h=>{const k=iso(new Date());st.hours[k]=+((st.hours[k]||0)+h).toFixed(2);save();if(!V('climb').hidden)home()};
+const stop=()=>{clearInterval(run);run=null;$('go').textContent=left<len*60?'Resume':'Start'};
+$('go').onclick=()=>{if(run)return stop();end=Date.now()+left*1000;$('go').textContent='Pause';run=setInterval(()=>{left=Math.max(0,Math.round((end-Date.now())/1000));clock();document.title=left?$('clock').textContent+' The Climb':'Done';if(!left){left=len*60;stop();clock();document.title='The Climb';addH(len/60);snow();toast(`${len} minutes added to your week`)}},500)};
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{len=+b.dataset.t;left=len*60;stop();clock()});$('log').onclick=()=>{addH(.5);toast('30 minutes added')};
+// ---------- backup
+$('save').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(st)],{type:'application/json'}));a.href=u;a.download=`climb-backup-${iso(new Date())}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(u),1e3)};
+$('load').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const o=JSON.parse(await f.text());if(!o||typeof o.done!=='object'||!o.done)throw 0;st=clean(o);save();toast('Backup loaded');show()}catch{toast("That file isn't a backup from this site")}};
+let old=null;try{old=JSON.parse(localStorage.getItem('ai_mlops_2027_3yoe_v2'))}catch{}
+const oldMap={c1:'c2',c2:'c1',c3:'c3',c4:'b5',c5:'b1'};if(old&&(old.jobs?.length||Object.values(old.certs||{}).some(c=>c.status==='Passed')))$('old').hidden=false;
+$('old').onclick=()=>{for(const k in oldMap)if(old.certs?.[k]?.status==='Passed')st.done[oldMap[k]]=old.certs[k].date||iso(new Date());const M={Wishlist:'To apply','Referral Sent':'Referral asked',Rejected:'Closed'};(old.jobs||[]).forEach(j=>{if(!st.apps.some(a=>a.c===j.company&&a.r===j.role))st.apps.push({c:j.company,r:j.role,s:M[j.status]||j.status,d:iso(new Date())})});save();toast('Copied. Your first tracker is unchanged');$('old').hidden=true};
+$('goal').onchange=e=>{st.goal=Math.min(60,Math.max(1,+e.target.value||9.5));e.target.value=st.goal;save();toast('Weekly goal saved')};
+let sure=0;$('wipe').onclick=e=>{if(!sure){sure=1;e.target.textContent='Click again to delete everything';setTimeout(()=>{sure=0;e.target.textContent='Delete all progress on this device'},4000);return}st=blank();save();sure=0;e.target.textContent='Delete all progress on this device';toast('Progress deleted');show()};
+// ---------- events and routing
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.id){const id=t.dataset.id;tick(id,t.checked);refresh();document.getElementById('i-'+id)?.focus({preventScroll:true})}else if(t.dataset.res){st.res[t.dataset.res]=t.value;save()}else if(t.dataset.ev){const k=t.dataset.ev,i=evs.indexOf(t.value);if(k[0]==='#')st.comps[k.slice(1)].s=t.value;else st.ev[k]=t.value;save();if(i>0){if(i>1)snow();toast(`${t.value}. ${evM[i]} m extra`)}}else if(t.dataset.app){st.apps[t.dataset.app].s=t.value;save();if(t.value==='Offer'){snow();toast('An offer! Congratulations.')}}});
+document.addEventListener('click',e=>{const t=e.target;if(t.dataset.copy)navigator.clipboard.writeText(t.dataset.copy).then(()=>toast('Copied'),()=>toast('Select the text and copy it'));if(t.dataset.delev){st.comps.splice(t.dataset.delev,1);save();hack()}if(t.dataset.del){st.apps.splice(t.dataset.del,1);save();apps()}const a=t.closest('a[href^="#"]');if(a&&a.hash===location.hash)show()});
+const views=[...document.querySelectorAll('[data-v]')],pages=[...document.querySelectorAll('[data-p]')],nav=[...document.querySelectorAll('nav a')];let view='climb';
+const draws={climb:home,cards:()=>{card?face():draw()},bosses,ready,slots,applications:apps,hackathons:hack,backup:()=>$('goal').value=st.goal};
+function refresh(){view.startsWith('level-')?level(+view.slice(6)):draws[view]?.()}
+function show(){let h=location.hash.slice(1)||'climb';if(h==='now')h='level-'+current().n;const id=h.split('--')[0],lm=/^level-([1-9]|1[0-2])$/.test(id);if(!lm&&!views.some(v=>v.dataset.v===id&&id!=='level')&&!pages.some(p=>p.dataset.p===id))h=view='climb';else view=id;
+ $('results').hidden=true;$('q').value='';views.forEach(v=>v.hidden=v.dataset.v!==(lm?'level':view));pages.forEach(p=>p.hidden=p.dataset.p!==view);
+ const doc=pages.some(p=>p.dataset.p===view),cur=lm?'#now':doc?'#library':'#'+view;nav.forEach(a=>a.getAttribute('href')===cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ [$('next'),V('level'),$('boss'),$('small'),$('slotl')].forEach(e=>e.innerHTML='');refresh();const t=h!==view&&document.getElementById(h);t?t.scrollIntoView():scrollTo(0,0)}
+addEventListener('hashchange',show);new ResizeObserver(()=>{if(view==='climb')map()}).observe($('map'));
+// ---------- search and reading
+document.querySelectorAll('.stack').forEach(t=>{const h=[...t.rows[0].cells].map(c=>c.textContent);[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=h[i]))});
+const index=[];pages.forEach(p=>{const title=p.querySelector('h1').textContent;let c={id:p.dataset.p,title,head:'',text:''};index.push(c);[...p.children].forEach(n=>{if(/^H[23]$/.test(n.tagName)){c={id:n.id||p.dataset.p,title,head:n.textContent,text:''};index.push(c)}else if(n.tagName!=='H1'&&!/toc|back/.test(n.className))c.text+=' '+n.textContent.replace(/\s+/g,' ')})});
+let timer;$('q').oninput=()=>{clearTimeout(timer);timer=setTimeout(find,120)};
+function find(){const q=$('q').value.trim().toLowerCase(),R=$('results');if(q.length<2){if(!R.hidden)show();return}
+ const words=q.split(/\s+/),hits=index.map(s=>{const a=(s.title+' '+s.head).toLowerCase(),b=s.text.toLowerCase();if(!words.every(w=>a.includes(w)||b.includes(w)))return 0;return{s,n:(s.head.toLowerCase().includes(q)?20:0)+(a.includes(q)?8:0)+(b.includes(q)?4:0)+Math.min(3,b.split(words[0]).length-1)}}).filter(Boolean).sort((a,b)=>b.n-a.n).slice(0,40);
+ R.innerHTML=`<h1>${hits.length?hits.length===40?'Top 40 results':hits.length+(hits.length===1?' result':' results'):'Nothing found'}</h1>${hits.length?'':'<p>Try one shorter word, such as "drift" or "agent".</p>'}`+hits.map(({s})=>{const at=Math.max(0,s.text.toLowerCase().indexOf(words[0])),cut=s.text.slice(Math.max(0,at-70),at+130),k=cut.toLowerCase().indexOf(words[0]);return`<a class="hit" href="#${s.id}"><b>${esc(s.head?s.title+': '+s.head:s.title)}</b>${k>=0?'…'+esc(cut.slice(0,k))+'<mark>'+esc(cut.slice(k,k+words[0].length))+'</mark>'+esc(cut.slice(k+words[0].length))+'…':esc(cut)}</a>`}).join('');
+ views.forEach(v=>v.hidden=true);pages.forEach(p=>p.hidden=true);R.hidden=false;scrollTo(0,0)}
+document.querySelectorAll('.all').forEach(b=>b.onclick=()=>{const on=b.dataset.on!=='1';b.closest('[data-p]').querySelectorAll('details').forEach(x=>x.open=on);b.dataset.on=on?1:0;b.textContent=on?'Hide all answers':'Show all answers'});
+document.querySelectorAll('.code').forEach(c=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';b.dataset.copy=c.querySelector('pre').textContent;c.append(b)});
+show();
+}
+</script></body></html>

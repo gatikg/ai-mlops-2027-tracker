@@ -1,0 +1,90 @@
+{
+ "rules": "Only this file changes during 2027. See PLAN-RULES.",
+ "slots": [
+  {
+   "level": 1,
+   "title": "Agent Skills and AGENTS.md",
+   "why": "Now shared standards, and used by most coding agents",
+   "do": "Add an AGENTS.md to your template, and write one small skill",
+   "status": "set"
+  },
+  {
+   "level": 2,
+   "title": "",
+   "why": "",
+   "do": "",
+   "status": "open"
+  },
+  {
+   "level": 3,
+   "title": "",
+   "why": "",
+   "do": "",
+   "status": "open"
+  },
+  {
+   "level": 4,
+   "title": "",
+   "why": "",
+   "do": "",
+   "status": "open"
+  },
+  {
+   "level": 5,
+   "title": "MCP's spring release",
+   "why": "Targeted for 30 March 2027",
+   "do": "Read what changed. Run your starter checker against it",
+   "status": "planned"
+  },
+  {
+   "level": 6,
+   "title": "India's DPDP duties start to apply",
+   "why": "Most apply 18 months after November 2025, so around mid-May 2027",
+   "do": "Map where personal data goes in Project 3",
+   "status": "planned"
+  },
+  {
+   "level": 7,
+   "title": "",
+   "why": "",
+   "do": "",
+   "status": "open"
+  },
+  {
+   "level": 8,
+   "title": "",
+   "why": "",
+   "do": "",
+   "status": "open"
+  },
+  {
+   "level": 9,
+   "title": "",
+   "why": "",
+   "do": "",
+   "status": "open"
+  },
+  {
+   "level": 10,
+   "title": "",
+   "why": "",
+   "do": "",
+   "status": "open"
+  },
+  {
+   "level": 11,
+   "title": "",
+   "why": "",
+   "do": "",
+   "status": "open"
+  },
+  {
+   "level": 12,
+   "title": "MCP's autumn release",
+   "why": "Expected around 28 September 2027",
+   "do": "Update your flagship, and post what breaks",
+   "status": "planned"
+  }
+ ],
+ "log": []
+}
