@@ -1,4 +1,4 @@
-"""Build quest/index.html from plan/ and library/.   Usage: python build.py [output.html]
+"""Build quest/index.html from plan/, lessons/ and library/.   Usage: python build.py [output.html]
 Needs: pip install markdown. Stops if a link, topic or date doesn't check out."""
 import datetime as dt, html, json, os, re, subprocess, sys
 from pathlib import Path
@@ -107,13 +107,47 @@ for group, items in SITE:
     for slug, name, file in items:
         nav += f'<li><a href="#{slug}">{html.escape(name, quote=False)}</a></li>'; h, c = page(slug, name, file); pages += h; total += c
     nav += "</ul></section>"
+# ---- lessons: one per topic, plus the 2027 radar
+SRC = json.loads((HERE / "lessons/sources.json").read_text(encoding="utf-8")); LESSONS, RADAR, words = "", [], 0
+STEP = ["How it works", "Do it", "Traps", "Prove it"]
+want = {t["id"] for l in P["levels"] for t in l["topics"]}; have = set()
+for f in sorted((HERE / "lessons").glob("*.md")):
+    parts = re.split(r"(?m)^## (t\d+-\d+|n\d+)$", f.read_text(encoding="utf-8"))
+    for lid, text in zip(parts[1::2], parts[2::2]):
+        if lid in have: err.append("two lessons: " + lid)
+        have.add(lid); words += len(text.split()); meta = dict(re.findall(r"(?m)^(status|title): (.+)$", text)) if lid[0] == "n" else {}
+        if meta: text = re.sub(r"(?m)^(status|title): .+\n", "", text)
+        bits = re.split(r"(?m)^### (How it works|Do it|Traps|Prove it|Go deeper)$", text.strip()); secs = []; idea = md(bits[0].strip()).replace("<p>", '<p class="idea">')
+        if meta: RADAR.append({"id": lid, **meta, "lead": " ".join(re.split(r"(?<=[.?!])\s", re.sub(r"[*`]", "", bits[0].strip()))[:2])})
+        if [b for b in bits[1::2] if b != "Go deeper"] != STEP: err.append(f"{lid}: sections {bits[1::2]}")
+        for name, body in zip(bits[1::2], bits[2::2]):
+            body = body.strip()
+            if name == "Prove it":
+                qa = re.findall(r"(?m)^Q: (.+)\nA: (.+)$", body)
+                if len(qa) != 2: err.append(f"{lid}: {len(qa)} questions")
+                h = "<p>Say each answer aloud before you open it. They also turn up later in the Arena.</p>" + "".join(f"<details><summary>{md(q)[3:-4]}</summary><div>{md(a)}</div></details>" for q, a in qa)
+            elif name == "Go deeper":
+                h = ""
+                for line in body.split("\n"):
+                    k, why = line.split(": ", 1)
+                    if k not in SRC: err.append(f"{lid}: no source {k}"); continue
+                    h += f'<li><a target="_blank" rel="noopener" href="{SRC[k][1]}">{html.escape(SRC[k][0], quote=False)}</a>{html.escape(why, quote=False)}</li>'
+                h = f'<ul class="src">{h}</ul>'
+            else: h = md(body)
+            if name == "Do it" and "```" in body: h += '<p class="soft">Names the code doesn\'t define, such as your own data, model or client, are yours to fill in.</p>'
+            if name == "How it works": name, h = "Learn", idea + "<h3>How it works</h3>" + h
+            secs.append((name, h))
+        LESSONS += f'<article data-l="{lid}">' + "".join(f'<section data-s="{n}">{h}</section>' for n, h in secs) + "</article>"
+RADAR.sort(key=lambda r: int(r["id"][1:]))
+err += [f"no lesson for {x}" for x in sorted(want - have)] + [f"lesson without a topic: {x}" for x in have - want if x[0] == "t"]
+err += [f"slot lesson {s['lesson']}" for s in S["slots"] if s.get("lesson") and s["lesson"] not in have]
 js = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 out = (HERE / "template.html").read_text(encoding="utf-8")
-for k, v in (("LIBRARY", nav), ("PAGES", pages), ("PLAN", js(P)), ("SLOTS", js(S)), ("COVER", js(C)), ("EVENTS", js(E))): out = out.replace(f"@@{k}@@", v)
+for k, v in (("LIBRARY", nav), ("PAGES", pages), ("PLAN", js(P)), ("SLOTS", js(S)), ("COVER", js(C)), ("EVENTS", js(E)), ("RADAR", js(RADAR)), ("LESSONS", LESSONS)): out = out.replace(f"@@{k}@@", v)
 ids = set(re.findall(r'(?:data-p|data-v|id)="([^"]+)"', out))
-bad = sorted({h for h in re.findall(r'href="#([^"$]+)"', out) if h != "now" and h not in ids and not re.match(r"level-\d+$", h)})
+bad = sorted({h for h in re.findall(r'href="#([^"$]+)"', out) if h != "now" and h not in ids and h not in have and not re.match(r"level-\d+$", h)})
 missing = [str(p.relative_to(LIB)) for p in LIB.rglob("*.md") if str(p.relative_to(LIB)).replace("\\", "/") not in SLUG]
 personal = re.findall(r"[\w.+-]+@(?:gmail|yahoo|outlook|hotmail)\.\w+|instagram\.com/\S+", out)
 if err or bad or unresolved or missing or personal: raise SystemExit(f"Problems: {err} links {bad} {unresolved}; not in the menu {missing}; personal {personal}")
 OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text(out, encoding="utf-8")
-print(f"{OUT}: {len(out)//1024} KB, {len(names)} topics, {len(SLUG)} pages, {total} question cards")
+print(f"{OUT}: {len(out)//1024} KB, {len(names)} topics, {len(have)} lessons ({words:,} words), {len(SLUG)} pages, {total} question cards")

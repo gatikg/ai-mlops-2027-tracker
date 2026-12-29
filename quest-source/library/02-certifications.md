@@ -2,17 +2,35 @@
 
 Checked on **29 December 2026**. Prices exclude tax, and Microsoft prices by country, so check the exam page before you budget.
 
+## The honest part first
+
+**Certificates rarely decide a hire. Projects do.** In one count of 27,854 US ads for ML engineers, only **1.4%** named any certificate. For MLOps it was 4.2% of 3,447 ads. In another set of 315 AI ads, 7% named a certificate and 17% named a portfolio, GitHub or open source.
+
+So take **few, well-known** ones, and spend the rest of the time building. A respected name also helps you get past the first filter, more so in consulting and service companies.
+
 ## Your order
 
-| When | Exam | Why |
+| When | Exam | Why this one |
 |---|---|---|
-| By 18 April | [**DP-750**](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750), Azure Databricks Data Engineer | Straight after your lakehouse project |
-| By 30 May | [**AI-300**](https://learn.microsoft.com/en-gb/credentials/certifications/resources/study-guides/ai-300), Azure MLOps Engineer | Nearly half is generative AI operations, so it follows RAG and evals |
-| By 18 July | [**AI-103**](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103), Azure AI Apps and Agents Developer | After your agent project. Includes vision, speech and documents |
-| Boss, my first pick | [**AI-500**](https://www.certifydeck.com/en/articles/ai-500-multi-agent-ai-solutions-expert), Multi-Agent AI Solutions Expert | Expert level. Requires AI-103 |
-| Boss, my second pick | [**CKA**](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/), Kubernetes administrator | Live tasks, so it carries weight |
+| By 18 April | [**Databricks Data Engineer Associate**](https://www.databricks.com/learn/certification/data-engineer-associate) | Among the data certificates named most in US ads. Straight after your lakehouse project |
+| By 18 July | [**AI-103**](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103), Azure AI Apps and Agents Developer | Replaced AI-102, whose mentions in US ads rose about eight times in the first half of 2026 |
+| Tough pick 1 | [**CKA**](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/), Kubernetes administrator | Live tasks, not multiple choice. Mentions went from 228 to 758 in the same six months |
+| Tough pick 2 | [**AWS Solutions Architect Associate**](https://aws.amazon.com/certification/certified-solutions-architect-associate/) | The most named cloud certificate in those counts, with about 1,500 to 2,250 ads |
 
-Other bosses are on the Bosses page. **Three core exams plus two tough ones is enough.** After that, a project is worth more.
+**That's enough.** Two on the main path, two tough ones if you have time.
+
+## How each one is really seen
+
+| Group | Certificates |
+|---|---|
+| **Named in job ads** | AWS Solutions Architect Associate, Databricks Data Engineer Associate, CKA, Terraform Associate, Google Cloud Architect and Data Engineer, AWS DevOps Professional, Databricks ML Professional, Azure AI-102 (now AI-103) |
+| **Too new to tell** | AI-300, DP-750, AI-500, AWS Generative AI Developer, the new AWS ML Engineer version, Databricks Context Engineer, NVIDIA Agentic AI |
+| **Good for one role** | PL-300 for analysts, DP-700 for Microsoft data teams, AZ-104 for Azure administrators |
+| **Learn from it, don't rely on it** | Course certificates from Coursera, Google, IBM and similar, and free badges |
+
+**Two changes from the first version of this plan.** The Databricks exam replaced **DP-750**, which covers much the same ground but is too new to show up in the counts I found. **AI-300** moved from required to optional for the same reason, and its time went to evals, which more than half of AI engineering posts ask for.
+
+**How sure is this?** The counts come from [Axial Search](https://axialsearch.com), [Square1 AI](https://square1ai.com) and [CertDemand](https://certdemand.com), mostly for the United States. Counts move a lot from month to month, and I found no solid count for India. Before you pay for any exam, search its name on LinkedIn and Naukri for the city you want.
 
 **Free badges for spare evenings:** Hugging Face Agents Course, Databricks AI Agent Fundamentals, Oracle Agentic AI Foundations.
 
@@ -45,7 +63,7 @@ Other bosses are on the Bosses page. **Three core exams plus two tough ones is e
 | Certificate | Price | Exam | Verdict |
 |---|---|---|---|
 | [Azure AI-103](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103), AI Apps and Agents Developer | By country | 700 to pass | **In your plan** |
-| Azure AI-300, MLOps Engineer | By country | 700 to pass | **In your plan.** Replaced DP-100 |
+| [Azure AI-300](https://learn.microsoft.com/en-gb/credentials/certifications/resources/study-guides/ai-300), MLOps Engineer | By country | 700 to pass | Optional. Replaced DP-100. Too new to appear in ad counts |
 | [AWS ML Engineer Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) (C02) | $75 beta, $150 current version | 170 min beta | **Strong pick for ML engineers.** Confirm the version when booking |
 | [AWS Generative AI Developer Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) | $300 | 75 questions, 180 min | High signal, but AWS suggests 2+ years' experience |
 | [Google Professional ML Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) | $200 | 50–60 questions, 2 h | Respected. Google recommends 3+ years. Recently updated to cover its agent platform |
@@ -67,7 +85,7 @@ Prices from [KodeKloud's list](https://kodekloud.com/blog/devops-cloud-ai-certif
 | **Terraform Associate (004)** | $70.50 | 1 h, multiple choice | Optional boss. Cheap and widely asked for |
 | [CKA](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/), Kubernetes administrator | $445, one retake | 2 h of live tasks, valid 2 years | **Tough one to aim for** |
 | CKAD, Kubernetes developer | $445, one retake | 2 h of live tasks | Instead of CKA if you prefer building apps |
-| AWS Solutions Architect Associate (SAA-C03) | $150 | 65 questions, 130 min | Good if you target cloud roles more than ML |
+| AWS Solutions Architect Associate (SAA-C03) | $150 | 65 questions, 130 min | **Tough pick 2.** Widely named |
 | AWS DevOps Engineer Professional | $300 | 75 questions, 180 min | Later, with experience |
 | Azure Administrator (AZ-104) | About $165 in the US | 100 min | For Azure employers |
 | Azure DevOps Expert (AZ-400) | | | **Don't start it.** Retires 1 February 2027. AZ-401 replaces it |
@@ -78,8 +96,9 @@ Prices from [KodeKloud's list](https://kodekloud.com/blog/devops-cloud-ai-certif
 |---|---|---|
 | [Microsoft PL-300](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/), Power BI Data Analyst | By country | **Best data analyst certificate** for most job markets |
 | [Microsoft DP-700](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/), Fabric Data Engineer | By country | Good for Microsoft shops |
-| **Microsoft DP-750**, Azure Databricks Data Engineer | By country | **In your plan** |
-| [Databricks Data Engineer Associate](https://www.databricks.com/learn/certification/data-engineer-associate) | $200 | **Strong data engineering pick** |
+| [Microsoft DP-750](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750), Azure Databricks Data Engineer | By country | Optional. Much the same ground as the Databricks exam |
+| [Databricks Data Engineer Associate](https://www.databricks.com/learn/certification/data-engineer-associate) | $200 | **In your plan** |
+| [Databricks ML Professional](https://www.databricks.com/learn/certification/machine-learning-professional) | $200 | Named in ML and MLOps ads. 59 questions, 120 min |
 | Google Data Analytics Professional (Coursera) | Subscription | Good course for beginners, weak as a signal by itself |
 | IBM Data Analyst Professional (Coursera) | Subscription | As above. Pick this **or** Google's, not both |
 | IBM Data Analytics with Excel and R (Coursera) | Subscription | Skip unless you need R |

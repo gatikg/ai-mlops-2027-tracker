@@ -1,5 +1,6 @@
 {
  "rules": [
+  "Every event here comes from a known company or lab, or is a Kaggle competition with real prize money. Each pays $10,000 or more, and I read its rules for India",
   "Enter two or three this year, not every one. A weekend event costs about two normal weeks of study",
   "Catch-up weeks are the best fit: 26 March to 1 April, and 25 June to 1 July",
   "Enter with a project you're already building, so the work counts twice. Check that the rules allow existing work",
@@ -10,5 +11,38 @@
   "kaggle-petfinder-2027": "Could double as project 1 in level 3, which also needs a live ML app",
   "nebius-2027": "Could give you a head start on project 3 or 4",
   "twilio-voice-2027": "Overlaps levels 1 and 2, so expect to use a free weekend"
- }
+ },
+ "dates": [
+  [
+   "2027-03-30",
+   "MCP's next release",
+   "If it holds. Run your checker against it"
+  ],
+  [
+   "2027-05-13",
+   "India's DPDP duties begin",
+   "Most start 18 months after the rules of November 2025",
+   "About mid-May"
+  ],
+  [
+   "2027-08-02",
+   "EU countries must have an AI test zone running",
+   "Each member state needs at least one regulatory sandbox"
+  ],
+  [
+   "2027-09-09",
+   "KubeCon India, Bengaluru",
+   "9 and 10 September. Check the official site before you book"
+  ],
+  [
+   "2027-09-28",
+   "MCP's autumn release",
+   "Expected around this date"
+  ],
+  [
+   "2027-12-02",
+   "EU high-risk AI rules start",
+   "Covers uses such as hiring and credit"
+  ]
+ ]
 }

@@ -103,6 +103,14 @@
      "page": "communication",
      "need": "must",
      "roles": "*"
+    },
+    {
+     "id": "t1-12",
+     "name": "pandas, NumPy and Polars",
+     "can": "Join, group and reshape a million rows without a loop, and check the join",
+     "page": "sql-bi",
+     "need": "must",
+     "roles": "MSNE"
     }
    ],
    "build": {
@@ -249,6 +257,46 @@
      "page": "system-design",
      "need": "know",
      "roles": "MS"
+    },
+    {
+     "id": "t2-15",
+     "name": "Linear and logistic regression",
+     "can": "Fit both, explain every number to a manager, and know when they mislead",
+     "page": "ml",
+     "need": "must",
+     "roles": "MSN"
+    },
+    {
+     "id": "t2-16",
+     "name": "Cleaning and exploring data",
+     "can": "Take a messy file, list what's wrong, fix it, and explain each choice",
+     "page": "ml",
+     "need": "must",
+     "roles": "MSNE"
+    },
+    {
+     "id": "t2-17",
+     "name": "Feature engineering and rare classes",
+     "can": "Build features safely, and handle a target that's 1% yes",
+     "page": "ml",
+     "need": "must",
+     "roles": "MS"
+    },
+    {
+     "id": "t2-18",
+     "name": "Tuning and AutoML",
+     "can": "Tune with Optuna on a budget, without fooling yourself",
+     "page": "ml",
+     "need": "should",
+     "roles": "MS"
+    },
+    {
+     "id": "t2-19",
+     "name": "Bayesian thinking and marketing mix",
+     "can": "Update a belief with data, and explain a marketing mix model",
+     "page": "experiments",
+     "need": "know",
+     "roles": "S"
     }
    ],
    "build": {
@@ -386,6 +434,22 @@
      "can": "Set a budget alert, and list the usual surprise bills",
      "page": "governance",
      "need": "must",
+     "roles": "AOE"
+    },
+    {
+     "id": "t3-14",
+     "name": "Batch, online and edge prediction",
+     "can": "Choose one for a use case, with cost and delay",
+     "page": "mlops",
+     "need": "must",
+     "roles": "MO"
+    },
+    {
+     "id": "t3-15",
+     "name": "AWS and Google equivalents",
+     "can": "Redraw your Azure project on AWS and Google Cloud",
+     "page": "cloud",
+     "need": "know",
      "roles": "AOE"
     }
    ],
@@ -534,12 +598,20 @@
      "page": "communication",
      "need": "must",
      "roles": "SN"
+    },
+    {
+     "id": "t4-15",
+     "name": "Lakehouse, Parquet and Iceberg",
+     "can": "Explain why Parquet is fast and what a table format adds",
+     "page": "data-engineering",
+     "need": "must",
+     "roles": "E"
     }
    ],
    "build": {
     "id": "p2",
     "title": "Project 2: lakehouse with a decision on top",
-    "why": "Covers data engineering and analyst roles, and most of the DP-750 exam.",
+    "why": "Covers data engineering and analyst roles, and most of the Databricks exam.",
     "page": "projects",
     "steps": [
      "Bronze, silver and gold tables on Databricks, from public data with a million rows or more",
@@ -568,7 +640,7 @@
     "exam": 6,
     "slot": 2.5
    },
-   "goal": "Understand what happens between a prompt and a bill. Pass DP-750 while the lakehouse is fresh.",
+   "goal": "Understand what happens between a prompt and a bill. Pass the Databricks exam while the lakehouse is fresh.",
    "topics": [
     {
      "id": "t5-1",
@@ -665,6 +737,22 @@
      "page": "serving",
      "need": "should",
      "roles": "AM"
+    },
+    {
+     "id": "t5-13",
+     "name": "What's inside a modern model",
+     "can": "Explain RoPE, GQA and mixture of experts by the problem each solves",
+     "page": "llms",
+     "need": "should",
+     "roles": "AM"
+    },
+    {
+     "id": "t5-14",
+     "name": "Reasoning models and thinking longer",
+     "can": "Decide when extra thinking is worth the money, with a test",
+     "page": "llms",
+     "need": "should",
+     "roles": "A"
     }
    ],
    "build": {
@@ -681,12 +769,12 @@
     "measure": "Cost per answer and time to first token for three models"
    },
    "exam": {
-    "id": "c1",
-    "code": "DP-750",
-    "name": "Azure Databricks Data Engineer Associate",
+    "id": "c4",
+    "code": "Databricks Data Engineer",
+    "name": "Databricks Certified Data Engineer Associate, $200",
     "by": "2027-04-18",
-    "note": "Microsoft posted updated skills for 14 January 2027. Use that version.",
-    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750"
+    "note": "45 questions in 90 minutes, valid for two years. One of the data certificates employers name most. Your lakehouse project covers most of it.",
+    "url": "https://www.databricks.com/learn/certification/data-engineer-associate"
    },
    "github": "Your first merged pull request, however small",
    "post": "Where the money goes in one AI request, in one picture",
@@ -793,6 +881,14 @@
      "page": "agents",
      "need": "should",
      "roles": "ANE"
+    },
+    {
+     "id": "t6-12",
+     "name": "Tuning embeddings and synthetic data",
+     "can": "Make training pairs, tune a model, and prove it on real questions",
+     "page": "rag",
+     "need": "should",
+     "roles": "A"
     }
    ],
    "build": {
@@ -816,18 +912,17 @@
   },
   {
    "n": 7,
-   "name": "Evals, and exam two",
+   "name": "Evals",
    "camp": "The proving ground",
    "start": "2027-05-14",
    "end": "2027-06-03",
    "hours": {
-    "learn": 6,
-    "build": 9,
+    "learn": 9,
+    "build": 13,
     "drill": 4,
-    "exam": 7,
     "slot": 2.5
    },
-   "goal": "Prove quality with numbers. This is what separates you from people with a demo. Pass AI-300.",
+   "goal": "Prove quality with numbers. This is what separates you from people with a demo.",
    "topics": [
     {
      "id": "t7-1",
@@ -932,14 +1027,7 @@
     ],
     "measure": "Judge agreement with you, regressions caught out of ten, faithfulness"
    },
-   "exam": {
-    "id": "c2",
-    "code": "AI-300",
-    "name": "Azure MLOps Engineer Associate",
-    "by": "2027-05-30",
-    "note": "Nearly half is generative AI operations, so it comes after RAG and evals, not in March.",
-    "url": "https://learn.microsoft.com/en-gb/credentials/certifications/resources/study-guides/ai-300"
-   },
+   "exam": null,
    "github": "Answer three questions from other users in a project you know",
    "post": "I planted ten bugs in my own AI app. My tests caught [X]",
    "badge": "Proof over promise"
@@ -1045,6 +1133,14 @@
      "page": "agents",
      "need": "know",
      "roles": "A"
+    },
+    {
+     "id": "t8-12",
+     "name": "Harness engineering and long jobs",
+     "can": "Keep an agent on track for hours with files, checks and limits",
+     "page": "agents",
+     "need": "should",
+     "roles": "A"
     }
    ],
    "build": {
@@ -1068,7 +1164,7 @@
   },
   {
    "n": 9,
-   "name": "Vision, voice, teams of agents, and exam three",
+   "name": "Vision, voice, teams of agents, and exam two",
    "camp": "The observatory",
    "start": "2027-07-02",
    "end": "2027-07-22",
@@ -1180,7 +1276,7 @@
     "code": "AI-103",
     "name": "Azure AI Apps and Agents Developer Associate",
     "by": "2027-07-18",
-    "note": "Needed before the AI-500 boss exam.",
+    "note": "It replaced AI-102, the Azure AI certificate employers named. Also needed before the AI-500 boss.",
     "url": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103"
    },
    "github": "Third merged pull request, this time a real fix",
@@ -1304,6 +1400,14 @@
      "page": "governance",
      "need": "should",
      "roles": "OE"
+    },
+    {
+     "id": "t10-14",
+     "name": "Red teaming",
+     "can": "Attack your own system from a written list, and report the rates",
+     "page": "security",
+     "need": "should",
+     "roles": "AO"
     }
    ],
    "build": {
@@ -1434,6 +1538,38 @@
      "page": "cloud",
      "need": "must",
      "roles": "MOE"
+    },
+    {
+     "id": "t11-13",
+     "name": "Kubernetes for ML",
+     "can": "Run a model on a GPU node, scale it on waiting requests, deploy with GitOps",
+     "page": "cloud",
+     "need": "should",
+     "roles": "O"
+    },
+    {
+     "id": "t11-14",
+     "name": "CNNs, RNNs and classic networks",
+     "can": "Explain each, and say when you'd still use it",
+     "page": "deep-learning",
+     "need": "should",
+     "roles": "MS"
+    },
+    {
+     "id": "t11-15",
+     "name": "GPU memory sums",
+     "can": "Work out aloud whether a model fits, and for how many users",
+     "page": "serving",
+     "need": "must",
+     "roles": "MO"
+    },
+    {
+     "id": "t11-16",
+     "name": "Reinforcement learning basics",
+     "can": "Explain reward, policy and exploring, and code a bandit",
+     "page": "deep-learning",
+     "need": "know",
+     "roles": "MS"
     }
    ],
    "build": {
@@ -1572,6 +1708,14 @@
      "page": "jobs",
      "need": "must",
      "roles": "*"
+    },
+    {
+     "id": "t12-14",
+     "name": "Working in a team",
+     "can": "Write a decision record and a useful code review",
+     "page": "communication",
+     "need": "should",
+     "roles": "*"
     }
    ],
    "build": {
@@ -1596,17 +1740,6 @@
  ],
  "bosses": [
   {
-   "id": "b1",
-   "kind": "Exam",
-   "pick": true,
-   "title": "AI-500: Multi-Agent AI Solutions Expert",
-   "hours": 40,
-   "cost": "Priced by country",
-   "after": "AI-103, which it requires",
-   "why": "Expert level, and it builds directly on your main path. Best value of the tough exams.",
-   "url": "https://www.certifydeck.com/en/articles/ai-500-multi-agent-ai-solutions-expert"
-  },
-  {
    "id": "b2",
    "kind": "Exam",
    "pick": true,
@@ -1614,38 +1747,33 @@
    "hours": 70,
    "cost": "$445, one retake included",
    "after": "Level 11",
-   "why": "Two hours of live tasks. Can't be crammed, so people trust it.",
-   "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/"
+   "why": "Two hours fixing live clusters, so it can't be crammed. Demand for it in US ads more than tripled in the first half of 2026.",
+   "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
+   "tier": "ads"
   },
   {
-   "id": "b3",
+   "id": "b16",
    "kind": "Exam",
-   "title": "AWS Generative AI Developer Professional",
-   "hours": 70,
-   "cost": "$300",
-   "after": "Level 10",
-   "why": "Proves you aren't tied to one cloud. AWS suggests two or more years of experience.",
-   "url": "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/"
-  },
-  {
-   "id": "b4",
-   "kind": "Exam",
-   "title": "AWS ML Engineer Associate, new version",
-   "hours": 45,
-   "cost": "$75 in beta. Final price not confirmed",
+   "pick": true,
+   "title": "AWS Solutions Architect Associate",
+   "hours": 50,
+   "cost": "$150",
    "after": "Level 7",
-   "why": "A lighter way to add AWS. Check that you book the new version.",
-   "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/"
+   "why": "The most named cloud certificate in the US job-ad counts I found. It also shows you aren't tied to Azure.",
+   "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+   "tier": "ads"
   },
   {
-   "id": "b5",
+   "id": "b17",
    "kind": "Exam",
-   "title": "Databricks Generative AI Engineer Associate",
-   "hours": 25,
+   "pick": false,
+   "title": "Databricks Machine Learning Professional",
+   "hours": 40,
    "cost": "$200",
    "after": "Level 7",
-   "why": "A short step after DP-750 and RAG.",
-   "url": "https://www.databricks.com/learn/certification/genai-engineer-associate"
+   "why": "One of the few ML certificates that show up by name in ML and MLOps ads. Half of it is MLOps.",
+   "url": "https://www.databricks.com/learn/certification/machine-learning-professional",
+   "tier": "ads"
   },
   {
    "id": "b6",
@@ -1654,8 +1782,10 @@
    "hours": 20,
    "cost": "$70.50",
    "after": "Level 3",
-   "why": "Cheap, quick, and named in ops posts.",
-   "url": "https://certiguard.io/certifications/terraform-associate/"
+   "why": "Cheap and quick. Mentions in US ads more than doubled in the first half of 2026.",
+   "url": "https://certiguard.io/certifications/terraform-associate/",
+   "pick": false,
+   "tier": "ads"
   },
   {
    "id": "b7",
@@ -1665,7 +1795,81 @@
    "cost": "Priced by country",
    "after": "Level 4",
    "why": "Only if you're applying for analyst roles.",
-   "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/"
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+   "pick": false,
+   "tier": "role"
+  },
+  {
+   "id": "b1",
+   "kind": "Exam",
+   "pick": false,
+   "title": "AI-500: Multi-Agent AI Solutions Expert",
+   "hours": 40,
+   "cost": "Priced by country",
+   "after": "AI-103, which it requires",
+   "why": "Expert level, and it builds on your AI-103. New, so few ads name it yet. Take it for the learning.",
+   "url": "https://www.certifydeck.com/en/articles/ai-500-multi-agent-ai-solutions-expert",
+   "tier": "new"
+  },
+  {
+   "id": "b3",
+   "kind": "Exam",
+   "title": "AWS Generative AI Developer Professional",
+   "hours": 70,
+   "cost": "$300",
+   "after": "Level 10",
+   "why": "Proves you aren't tied to one cloud. AWS suggests two or more years of experience.",
+   "url": "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/",
+   "pick": false,
+   "tier": "new"
+  },
+  {
+   "id": "b4",
+   "kind": "Exam",
+   "title": "AWS ML Engineer Associate, new version",
+   "hours": 45,
+   "cost": "$75 in beta. Final price not confirmed",
+   "after": "Level 7",
+   "why": "Its ancestor, AWS ML Specialty, was the most named ML certificate. This is the current ML one.",
+   "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
+   "pick": false,
+   "tier": "new"
+  },
+  {
+   "id": "b5",
+   "kind": "Exam",
+   "title": "Databricks Generative AI Engineer Associate",
+   "hours": 25,
+   "cost": "$200",
+   "after": "Level 7",
+   "why": "A short step after your Databricks exam and RAG.",
+   "url": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+   "pick": false,
+   "tier": "new"
+  },
+  {
+   "id": "c2",
+   "kind": "Exam",
+   "pick": false,
+   "title": "AI-300: Azure MLOps Engineer",
+   "hours": 30,
+   "cost": "Priced by country",
+   "after": "Level 7",
+   "why": "Replaced DP-100 in 2026. Good content for Azure teams, but too new to show up in job-ad counts.",
+   "url": "https://learn.microsoft.com/en-gb/credentials/certifications/resources/study-guides/ai-300",
+   "tier": "new"
+  },
+  {
+   "id": "c1",
+   "kind": "Exam",
+   "pick": false,
+   "title": "DP-750: Azure Databricks Data Engineer",
+   "hours": 20,
+   "cost": "Priced by country",
+   "after": "Your Databricks exam",
+   "why": "Much the same ground as your Databricks exam, with a Microsoft name. Take it only if an employer asks.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750",
+   "tier": "new"
   },
   {
    "id": "b8",
@@ -1697,7 +1901,8 @@
    "cost": "A few hours of rented GPU",
    "after": "Level 11",
    "why": "For MLOps and platform roles.",
-   "page": "tough"
+   "page": "tough",
+   "pick": false
   },
   {
    "id": "b11",
@@ -1707,7 +1912,8 @@
    "cost": "Free",
    "after": "Level 11",
    "why": "For ML engineering roles that dig into fundamentals.",
-   "page": "tough"
+   "page": "tough",
+   "pick": false
   },
   {
    "id": "b12",
@@ -1717,7 +1923,8 @@
    "cost": "Rented GPU",
    "after": "Level 11",
    "why": "For post-training and applied research roles.",
-   "page": "tough"
+   "page": "tough",
+   "pick": false
   },
   {
    "id": "b13",
@@ -1727,7 +1934,8 @@
    "cost": "Free",
    "after": "Level 11",
    "why": "For reliability and MLOps roles.",
-   "page": "tough"
+   "page": "tough",
+   "pick": false
   },
   {
    "id": "b14",
@@ -1737,7 +1945,8 @@
    "cost": "Free",
    "after": "Level 4",
    "why": "For finance employers, and ML plus streaming.",
-   "page": "tough"
+   "page": "tough",
+   "pick": false
   },
   {
    "id": "b15",
@@ -1747,7 +1956,8 @@
    "cost": "API use",
    "after": "Level 10",
    "why": "This was the capstone in your first tracker. Impressive in a demo.",
-   "page": "tough"
+   "page": "tough",
+   "pick": false
   }
  ],
  "small": [

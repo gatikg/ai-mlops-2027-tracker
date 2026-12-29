@@ -12,11 +12,11 @@ This plan is locked. New 2027 topics go into the slots at the bottom, so the lev
 | **2. Statistics and machine learning** | 22 January to 11 February | Project 1, first half: a price or demand forecast |  |
 | **3. Ship a model on Azure** | 12 February to 4 March | Project 1: self-watching forecast service |  |
 | **4. Data at scale** | 5 March to 1 April | Project 2: lakehouse with a decision on top |  |
-| **5. How language models work, and exam one** | 2 April to 22 April | Small build: streaming chat with a live cost counter | DP-750 by 18 April |
+| **5. How language models work, and exam one** | 2 April to 22 April | Small build: streaming chat with a live cost counter | Databricks Data Engineer by 18 April |
 | **6. Search and RAG** | 23 April to 13 May | Project 3, first half: document answers with sources |  |
-| **7. Evals, and exam two** | 14 May to 3 June | Project 3: evaluated document system | AI-300 by 30 May |
+| **7. Evals** | 14 May to 3 June | Project 3: evaluated document system |  |
 | **8. Agents and MCP** | 4 June to 1 July | Project 4: operations agent through MCP |  |
-| **9. Vision, voice, teams of agents, and exam three** | 2 July to 22 July | Small build: invoice reader that checks the totals | AI-103 by 18 July |
+| **9. Vision, voice, teams of agents, and exam two** | 2 July to 22 July | Small build: invoice reader that checks the totals | AI-103 by 18 July |
 | **10. Security and running AI in production** | 23 July to 12 August | Project 5: guarded multi-agent platform |  |
 | **11. Deep learning and serving models** | 13 August to 2 September | Project 6: a small model that beats a big one at one job |  |
 | **12. Launch and interviews** | 3 September to 30 September | Project 7, your flagship: the MCP upgrade checker |  |
@@ -53,13 +53,17 @@ They don't fit inside 9.5 hours a week. Take one when you're ahead, on holiday, 
 
 | Boss | Hours, roughly | Cost | Fight it after |
 |---|---|---|---|
-| **Pick.** AI-500: Multi-Agent AI Solutions Expert | 40 | Priced by country | AI-103, which it requires |
 | **Pick.** CKA: Kubernetes administrator | 70 | $445, one retake included | Level 11 |
+| **Pick.** AWS Solutions Architect Associate | 50 | $150 | Level 7 |
+| Databricks Machine Learning Professional | 40 | $200 | Level 7 |
+| Terraform Associate | 20 | $70.50 | Level 3 |
+| PL-300: Power BI Data Analyst | 30 | Priced by country | Level 4 |
+| AI-500: Multi-Agent AI Solutions Expert | 40 | Priced by country | AI-103, which it requires |
 | AWS Generative AI Developer Professional | 70 | $300 | Level 10 |
 | AWS ML Engineer Associate, new version | 45 | $75 in beta. Final price not confirmed | Level 7 |
 | Databricks Generative AI Engineer Associate | 25 | $200 | Level 7 |
-| Terraform Associate | 20 | $70.50 | Level 3 |
-| PL-300: Power BI Data Analyst | 30 | Priced by country | Level 4 |
+| AI-300: Azure MLOps Engineer | 30 | Priced by country | Level 7 |
+| DP-750: Azure Databricks Data Engineer | 20 | Priced by country | Your Databricks exam |
 | **Pick.** Production AI labs | 60 | Free | Level 7 |
 | **Pick.** Identity and delegation for agents | 40 | Free | Level 10 |
 | Inference platform on Kubernetes | 50 | A few hours of rented GPU | Level 11 |
@@ -76,16 +80,16 @@ Each level keeps 2.5 to 3 hours free for something new. A monthly check fills th
 | Level | Topic | What to do |
 |---|---|---|
 | 1 | Agent Skills and AGENTS.md | Add an AGENTS.md to your template, and write one small skill |
-| 2 | Open | Decided nearer the time |
-| 3 | Open | Decided nearer the time |
+| 2 | Spec-driven development and software factories | Build one feature twice, once from a prompt and once from a spec, and compare |
+| 3 | Small models on your own device | Run one offline and test it on 50 of your own examples |
 | 4 | Open | Decided nearer the time |
 | 5 | MCP's spring release | Read what changed. Run your starter checker against it |
-| 6 | India's DPDP duties start to apply | Map where personal data goes in Project 3 |
+| 6 | Securing agents, and India's DPDP duties | Map where personal data goes in Project 3 |
 | 7 | Open | Decided nearer the time |
-| 8 | Open | Decided nearer the time |
+| 8 | Apps inside the chat (MCP Apps) | Give your MCP server a table people can filter |
 | 9 | Open | Decided nearer the time |
 | 10 | Open | Decided nearer the time |
-| 11 | Open | Decided nearer the time |
+| 11 | Splitting the work of serving models | Show the stutter one long prompt causes, then fix it |
 | 12 | MCP's autumn release | Update your flagship, and post what breaks |
 
 **The rules**
@@ -102,7 +106,6 @@ Enter two or three this year. Use the catch-up weeks, and enter with something y
 
 | Date | What |
 |---|---|
-| 14 January | Updated skills list for DP-750 |
 | 3 to 16 February | [LFX Mentorship applications](https://certdirectory.io/blog/lfx-mentorship-2027-term-1-dates-and-how-to-apply), if you want a paid open-source mentorship |
 | 15 to 30 March | [Google Summer of Code applications](https://www.masaischool.com/resources/google-summer-of-code-2027-guide). Hard to combine with a full-time job |
 | 30 March | [MCP's next release](https://modelcontextprotocol.io/development/roadmap), if it holds |
@@ -112,6 +115,6 @@ Enter two or three this year. Use the catch-up weeks, and enter with something y
 
 ## What this can and can't promise
 
-I checked it against job posts, the three exams' official skill lists and your first tracker. The results are on the **Am I ready?** page. It covers what those asked for on 29 December 2026.
+I checked it against job posts, the two exams' official skill lists and your first tracker. The results are on the **Am I ready?** page. It covers what those asked for on 29 December 2026.
 
-No plan can promise a job, or predict everything 2027 brings. It also can't replace years of experience where a post insists on them. What it gives you is measured projects, three current exams, merged work in public projects, and practice explaining it all.
+No plan can promise a job, or predict everything 2027 brings. It also can't replace years of experience where a post insists on them. What it gives you is measured projects, two exams employers name, merged work in public projects, and practice explaining it all.

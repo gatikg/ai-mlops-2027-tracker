@@ -9,63 +9,20 @@
    "due": "2027-03-12T01:30:00+05:30",
    "prize": "$50,000 cash, $20,000 for first",
    "where": "Online",
-   "fit": "India is on its list of eligible countries, solo entry is fine, and there is time to do it well. Build an AI project on Nebius's cloud or model API.",
+   "fit": "Run by Nebius with NVIDIA as a partner. India is on its list of eligible countries, solo entry is fine, and there is time to do it well.",
    "url": "https://nebiusaibuilderhackathon.devpost.com/"
   },
   {
    "id": "twilio-voice-2027",
    "name": "Twilio Voice AI Hackathon",
-   "pick": true,
+   "pick": false,
    "group": "enter",
    "due": "2027-01-26T06:30:00+05:30",
    "prize": "$30,000 cash across 10 prizes",
    "where": "Online",
    "fit": "Build a voice agent people can phone. India isn't among the excluded countries. Ask for the promo code by 23 January, 1:30 AM IST.",
-   "url": "https://twilio.devpost.com/"
-  },
-  {
-   "id": "aicd-2027",
-   "name": "AICD Global Hackathon",
-   "pick": false,
-   "group": "enter",
-   "due": "2027-01-06T04:29:00+05:30",
-   "prize": "Trophy, title and certificates",
-   "where": "Online",
-   "fit": "Open to professionals and free, but you need a team of 2 to 5. The build runs 16 January to early February, and any AI model is allowed.",
-   "url": "https://aicommunitydays.ai/hackathon"
-  },
-  {
-   "id": "cognizant-web-2027",
-   "name": "Cognizant Open Agentic Web Challenge",
-   "pick": false,
-   "group": "enter",
-   "due": "2027-01-11T21:30:00+05:30",
-   "prize": "$10,000 cash, $5,000 for first",
-   "where": "Online",
-   "fit": "Build a website that runs AI agents in the browser. India isn't among the excluded countries.",
-   "url": "https://cognizant-agenticweb.devpost.com/"
-  },
-  {
-   "id": "cloud9-jetbrains-2027",
-   "name": "Cloud9 x JetBrains: Sky's The Limit",
-   "pick": false,
-   "group": "enter",
-   "due": "2027-01-13T00:30:00+05:30",
-   "prize": "$25,000 cash",
-   "where": "Online",
-   "fit": "Esports apps built with a JetBrains tool. Coding agents, including Claude, are encouraged. Check the country exceptions in the rules.",
-   "url": "https://cloud9.devpost.com/"
-  },
-  {
-   "id": "contextcon-2027",
-   "name": "ContextCon AI Hackathon",
-   "pick": false,
-   "group": "enter",
-   "due": "2027-01-18T12:29:00+05:30",
-   "prize": "$10,000, $4,000 for first",
-   "where": "Online, on HackerEarth",
-   "fit": "About shared memory for AI coding agents. Its listing says professionals and India are eligible.",
-   "url": "https://internshala.com/competitions/contextcon-ai-hackathon/"
+   "url": "https://twilio.devpost.com/",
+   "featured": true
   },
   {
    "id": "kaggle-petfinder-2027",
@@ -75,7 +32,7 @@
    "due": "2027-03-01T05:29:00+05:30",
    "prize": "$50,000, $20,000 for first",
    "where": "Online",
-   "fit": "You build a working ML app with a write-up, so it doubles as a portfolio project. The live demo must stay up during judging.",
+   "fit": "You build a working ML app with a write-up, so it doubles as a portfolio project. Teams can have up to five people.",
    "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good"
   },
   {
@@ -86,7 +43,7 @@
    "due": "2027-03-02T05:29:00+05:30",
    "prize": "$50,000, $16,000 for first",
    "where": "Online",
-   "fit": "An offline agent that plays browser games it hasn't seen. Hard.",
+   "fit": "Sponsored by Kaggle and Google DeepMind. Build an offline agent that plays browser games it hasn't seen. Hard. Accept the rules by 23 February, 5:29 AM IST.",
    "url": "https://www.kaggle.com/competitions/generalist-gaming-agent"
   },
   {
@@ -95,54 +52,10 @@
    "pick": false,
    "group": "kaggle",
    "due": "2027-03-19T05:29:00+05:30",
-   "prize": "$50,000",
+   "prize": "$50,000, $12,000 for first",
    "where": "Online",
-   "fit": "Medical prediction, close to classical ML. Entry usually closes about a week before the final date.",
+   "fit": "Run by Novartis, and close to classical ML. Accept the rules by 12 March, 5:29 AM IST.",
    "url": "https://www.kaggle.com/competitions/novartis-breastcancer"
-  },
-  {
-   "id": "kaggle-squares-2027",
-   "name": "Kaggle: Squares in Squares",
-   "pick": false,
-   "group": "kaggle",
-   "due": "2027-07-19T05:29:00+05:30",
-   "prize": "$50,000",
-   "where": "Online",
-   "fit": "A packing puzzle for optimisation or reinforcement learning. Accept the rules by 11 July.",
-   "url": "https://www.kaggle.com/competitions/squares-in-squares"
-  },
-  {
-   "id": "india-ai-fest-2027",
-   "name": "India AI Fest hackathon",
-   "pick": false,
-   "group": "check",
-   "due": "2027-01-20T23:59:00+05:30",
-   "prize": "Not announced",
-   "where": "Bengaluru final, 17 February",
-   "fit": "Open to developers and independent innovators. You pay your own travel. One listing gives 2 January as the deadline, so apply early.",
-   "url": "https://www.indiaaifest.com/ai-hackathon"
-  },
-  {
-   "id": "moss-blr-2027",
-   "name": "Moss Inference Hackathon, Bengaluru",
-   "pick": false,
-   "group": "check",
-   "due": "2027-01-19T23:59:00+05:30",
-   "prize": "₹50,000 plus model credits",
-   "where": "Bengaluru final, 24 January",
-   "fit": "Open to adults from any country. The kickoff was on 24 December, so check that you can still join.",
-   "url": "https://moss-inference-hackathon-blb.devpost.com/"
-  },
-  {
-   "id": "machine-age-2027",
-   "name": "MACHINE AGE",
-   "pick": false,
-   "group": "check",
-   "due": "2027-03-31T23:59:00+05:30",
-   "prize": "$10,000 cash",
-   "where": "Online",
-   "fit": "Its page says both \"students only\" and \"open to professionals\". Ask the organiser before you build.",
-   "url": "https://machineage.devpost.com/"
   }
  ]
 }

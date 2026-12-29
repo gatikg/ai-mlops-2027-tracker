@@ -57,4 +57,4 @@ Where generative apps are built on Azure: a model catalogue, agents, evaluation,
 
 Both separate storage from compute. Snowflake bills for virtual warehouses by time running. BigQuery can bill by data scanned, so partition, cluster and never `SELECT *`. SQL, modelling and quality tests carry over.
 
-**Exams on this page:** DP-750, AI-300 and AI-103, all in your plan. **Build:** projects 1 and 2.
+**Exams on this page:** Databricks Data Engineer Associate and AI-103 are in your plan. AI-300 and DP-750 are optional. **Build:** projects 1 and 2.

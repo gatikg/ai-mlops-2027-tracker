@@ -10,17 +10,19 @@
   },
   {
    "level": 2,
-   "title": "",
-   "why": "",
-   "do": "",
-   "status": "open"
+   "title": "Spec-driven development and software factories",
+   "why": "Coding agents write more of the code each month",
+   "do": "Build one feature twice, once from a prompt and once from a spec, and compare",
+   "status": "set",
+   "lesson": "n5"
   },
   {
    "level": 3,
-   "title": "",
-   "why": "",
-   "do": "",
-   "status": "open"
+   "title": "Small models on your own device",
+   "why": "Private, instant, and free for each use",
+   "do": "Run one offline and test it on 50 of your own examples",
+   "status": "set",
+   "lesson": "n8"
   },
   {
    "level": 4,
@@ -34,14 +36,16 @@
    "title": "MCP's spring release",
    "why": "Targeted for 30 March 2027",
    "do": "Read what changed. Run your starter checker against it",
-   "status": "planned"
+   "status": "planned",
+   "lesson": "n1"
   },
   {
    "level": 6,
-   "title": "India's DPDP duties start to apply",
-   "why": "Most apply 18 months after November 2025, so around mid-May 2027",
+   "title": "Securing agents, and India's DPDP duties",
+   "why": "Most duties start 18 months after November 2025, so about mid-May 2027",
    "do": "Map where personal data goes in Project 3",
-   "status": "planned"
+   "status": "set",
+   "lesson": "n11"
   },
   {
    "level": 7,
@@ -52,10 +56,11 @@
   },
   {
    "level": 8,
-   "title": "",
-   "why": "",
-   "do": "",
-   "status": "open"
+   "title": "Apps inside the chat (MCP Apps)",
+   "why": "One small screen that works in several AI apps, and few people build them yet",
+   "do": "Give your MCP server a table people can filter",
+   "status": "set",
+   "lesson": "n2"
   },
   {
    "level": 9,
@@ -73,18 +78,22 @@
   },
   {
    "level": 11,
-   "title": "",
-   "why": "",
-   "do": "",
-   "status": "open"
+   "title": "Splitting the work of serving models",
+   "why": "How large systems serve models now",
+   "do": "Show the stutter one long prompt causes, then fix it",
+   "status": "set",
+   "lesson": "n9"
   },
   {
    "level": 12,
    "title": "MCP's autumn release",
    "why": "Expected around 28 September 2027",
    "do": "Update your flagship, and post what breaks",
-   "status": "planned"
+   "status": "planned",
+   "lesson": "n1"
   }
  ],
- "log": []
+ "log": [
+  "2026-12-29: filled five slots from the 2027 lessons. Levels 4, 7, 9 and 10 stay open for what 2027 brings."
+ ]
 }

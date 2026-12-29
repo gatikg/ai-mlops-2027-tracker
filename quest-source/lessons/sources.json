@@ -1,0 +1,650 @@
+{
+"gitbook": [
+"Pro Git book",
+"https://git-scm.com/book/en/v2"
+],
+"missing": [
+"The Missing Semester, MIT",
+"https://missing.csail.mit.edu/"
+],
+"uvdocs": [
+"uv docs: using uv in Docker",
+"https://docs.astral.sh/uv/guides/integration/docker/"
+],
+"pytest": [
+"pytest documentation",
+"https://docs.pytest.org/en/stable/"
+],
+"pyfunc": [
+"Python functional programming guide",
+"https://docs.python.org/3/howto/functional.html"
+],
+"asyncio": [
+"Python asyncio documentation",
+"https://docs.python.org/3/library/asyncio.html"
+],
+"mdnhttp": [
+"MDN: HTTP",
+"https://developer.mozilla.org/en-US/docs/Web/HTTP"
+],
+"dockerbest": [
+"Docker build best practices",
+"https://docs.docker.com/build/building/best-practices/"
+],
+"pgex": [
+"PostgreSQL Exercises",
+"https://pgexercises.com/"
+],
+"neetcode": [
+"NeetCode roadmap",
+"https://neetcode.io/roadmap"
+],
+"agentsmd": [
+"AGENTS.md",
+"https://agents.md/"
+],
+"harness": [
+"Harness engineering, martinfowler.com",
+"https://martinfowler.com/articles/harness-engineering.html"
+],
+"pandas10": [
+"10 minutes to pandas",
+"https://pandas.pydata.org/docs/user_guide/10min.html"
+],
+"b3backprop": [
+"3Blue1Brown: backpropagation",
+"https://www.3blue1brown.com/lessons/backpropagation/"
+],
+"b3nn": [
+"3Blue1Brown: what is a neural network?",
+"https://www.3blue1brown.com/lessons/neural-networks/"
+],
+"seeing": [
+"Seeing Theory, Brown University",
+"https://seeing-theory.brown.edu/"
+],
+"evanmiller": [
+"Trustworthy Online Controlled Experiments",
+"https://experimentguide.com/"
+],
+"brave": [
+"Causal Inference for the Brave and True",
+"https://matheusfacure.github.io/python-causality-handbook/landing-page.html"
+],
+"effect": [
+"The Effect",
+"https://theeffectbook.net/"
+],
+"skpitfalls": [
+"scikit-learn: common pitfalls",
+"https://scikit-learn.org/stable/common_pitfalls.html"
+],
+"skcal": [
+"scikit-learn: probability calibration",
+"https://scikit-learn.org/stable/modules/calibration.html"
+],
+"gmlcrash": [
+"Google Machine Learning Crash Course",
+"https://developers.google.com/machine-learning/crash-course"
+],
+"islp": [
+"An Introduction to Statistical Learning (free)",
+"https://www.statlearning.com/"
+],
+"lgbmtune": [
+"LightGBM parameter tuning",
+"https://lightgbm.readthedocs.io/en/latest/Parameters-Tuning.html"
+],
+"fpp3": [
+"Forecasting: Principles and Practice (free)",
+"https://otexts.com/fpp3/"
+],
+"molnar": [
+"Interpretable Machine Learning (free)",
+"https://christophm.github.io/interpretable-ml-book/"
+],
+"shapdocs": [
+"SHAP documentation",
+"https://shap.readthedocs.io/en/latest/"
+],
+"grecsys": [
+"Google's recommendation systems course",
+"https://developers.google.com/machine-learning/recommendation"
+],
+"optuna": [
+"Optuna documentation",
+"https://optuna.readthedocs.io/en/stable/"
+],
+"fastapi": [
+"FastAPI tutorial",
+"https://fastapi.tiangolo.com/tutorial/"
+],
+"azstart": [
+"Microsoft Learn: AI apps and agents",
+"https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/"
+],
+"aca": [
+"Azure Container Apps overview",
+"https://learn.microsoft.com/en-us/azure/container-apps/overview"
+],
+"mlflow": [
+"MLflow tracking",
+"https://mlflow.org/docs/latest/ml/tracking/"
+],
+"ghactions": [
+"GitHub Actions documentation",
+"https://docs.github.com/en/actions"
+],
+"terraform": [
+"Terraform tutorials",
+"https://developer.hashicorp.com/terraform/tutorials"
+],
+"canary": [
+"Canary release, martinfowler.com",
+"https://martinfowler.com/bliki/CanaryRelease.html"
+],
+"evidently": [
+"Evidently documentation",
+"https://docs.evidentlyai.com/introduction"
+],
+"feast": [
+"Feast documentation",
+"https://docs.feast.dev/"
+],
+"airflow": [
+"Airflow core concepts",
+"https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/overview.html"
+],
+"mlopszoom": [
+"MLOps Zoomcamp (free)",
+"https://github.com/DataTalksClub/mlops-zoomcamp"
+],
+"sreslo": [
+"Google SRE book: service level objectives",
+"https://sre.google/sre-book/service-level-objectives/"
+],
+"azcost": [
+"Azure Well-Architected: cost",
+"https://learn.microsoft.com/en-us/azure/well-architected/cost-optimization/"
+],
+"azarch": [
+"Azure Architecture Center: AI and ML",
+"https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/data-science-and-machine-learning"
+],
+"modewin": [
+"Mode: SQL window functions",
+"https://mode.com/sql-tutorial/sql-window-functions/index.html"
+],
+"usetheindex": [
+"Use The Index, Luke (free)",
+"https://use-the-index-luke.com/"
+],
+"dezoom": [
+"Data Engineering Zoomcamp (free)",
+"https://github.com/DataTalksClub/data-engineering-zoomcamp"
+],
+"sparktune": [
+"Spark SQL performance tuning",
+"https://spark.apache.org/docs/latest/sql-performance-tuning.html"
+],
+"delta": [
+"Delta Lake on Databricks",
+"https://docs.databricks.com/aws/en/delta/"
+],
+"uc": [
+"Unity Catalog documentation",
+"https://docs.databricks.com/aws/en/data-governance/unity-catalog/"
+],
+"ldp": [
+"Lakeflow pipelines best practices",
+"https://docs.databricks.com/aws/en/ldp/best-practices/"
+],
+"kafka": [
+"Apache Kafka introduction",
+"https://kafka.apache.org/intro"
+],
+"dbt": [
+"dbt introduction",
+"https://docs.getdbt.com/docs/introduction"
+],
+"dax": [
+"DAX Guide",
+"https://dax.guide/"
+],
+"swd": [
+"storytelling with data",
+"https://www.storytellingwithdata.com/"
+],
+"b3attn": [
+"3Blue1Brown: attention",
+"https://www.3blue1brown.com/lessons/attention/"
+],
+"illustrated": [
+"The Illustrated Transformer",
+"https://jalammar.github.io/illustrated-transformer/"
+],
+"vllmanat": [
+"Anatomy of vLLM",
+"https://vllm.ai/blog/anatomy-of-vllm"
+],
+"hfllm": [
+"Hugging Face LLM course (free)",
+"https://huggingface.co/learn/llm-course/chapter1/1"
+],
+"zerohero": [
+"Karpathy: Neural Networks, Zero to Hero (free)",
+"https://karpathy.ai/zero-to-hero.html"
+],
+"r1": [
+"DeepSeek-R1 paper",
+"https://arxiv.org/abs/2501.12948"
+],
+"aieng": [
+"AI Engineering, book companion repo",
+"https://github.com/chiphuyen/aie-book"
+],
+"cookbook": [
+"Claude Cookbooks",
+"https://github.com/anthropics/claude-cookbooks"
+],
+"structured": [
+"Structured outputs, Claude docs",
+"https://platform.claude.com/docs/en/build-with-claude/structured-outputs"
+],
+"claudeprompt": [
+"Prompt engineering guide, Claude docs",
+"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
+],
+"ctxeng": [
+"Anthropic: effective context engineering",
+"https://anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+],
+"mteb": [
+"MTEB leaderboard",
+"https://huggingface.co/spaces/mteb/leaderboard"
+],
+"sbert": [
+"Sentence Transformers documentation",
+"https://sbert.net/"
+],
+"ollama": [
+"Ollama",
+"https://github.com/ollama/ollama"
+],
+"llamacpp": [
+"llama.cpp",
+"https://github.com/ggml-org/llama.cpp"
+],
+"scratch": [
+"LLMs from Scratch, code",
+"https://github.com/rasbt/LLMs-from-scratch"
+],
+"docling": [
+"Docling",
+"https://docling-project.github.io/docling/"
+],
+"ctxretr": [
+"Anthropic: contextual retrieval",
+"https://www.anthropic.com/engineering/contextual-retrieval"
+],
+"qdranttune": [
+"Qdrant: optimise performance",
+"https://qdrant.tech/documentation/ops-optimization/optimize/"
+],
+"qdranthybrid": [
+"Qdrant: hybrid search",
+"https://qdrant.tech/articles/hybrid-search/"
+],
+"sbertrerank": [
+"Sentence Transformers: retrieve and rerank",
+"https://sbert.net/examples/sparse_encoder/applications/retrieve_rerank/README.html"
+],
+"ragtech": [
+"RAG Techniques",
+"https://github.com/NirDiamant/RAG_Techniques"
+],
+"hamelfaq": [
+"Hamel Husain: evals FAQ",
+"https://hamel.dev/blog/posts/evals-faq/"
+],
+"trifecta": [
+"Simon Willison: the lethal trifecta",
+"https://simonwillison.net/2025/jun/16/the-lethal-trifecta/"
+],
+"dpdp": [
+"India's DPDP Act: timeline and duties, Taxmann",
+"https://www.taxmann.com/post/blog/analysis-indias-dpdp-act-and-rules/"
+],
+"graphrag": [
+"Microsoft GraphRAG",
+"https://microsoft.github.io/graphrag/"
+],
+"lgdocs": [
+"LangGraph overview",
+"https://docs.langchain.com/oss/python/langgraph/overview"
+],
+"hameleval": [
+"Hamel Husain: your AI product needs evals",
+"https://hamel.dev/blog/posts/evals/"
+],
+"ragas": [
+"Ragas metrics",
+"https://docs.ragas.io/en/stable/concepts/metrics/"
+],
+"judge": [
+"Judging LLM-as-a-judge, paper",
+"https://arxiv.org/abs/2306.05685"
+],
+"promptfoo": [
+"promptfoo",
+"https://github.com/promptfoo/promptfoo"
+],
+"langfuse": [
+"Langfuse: agent observability",
+"https://langfuse.com/blog/2024-07-ai-agent-observability-with-langfuse"
+],
+"foundry": [
+"What is Microsoft Foundry?",
+"https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry"
+],
+"effagents": [
+"Anthropic: building effective agents",
+"https://www.anthropic.com/engineering/building-effective-agents"
+],
+"hfagents": [
+"Hugging Face Agents course (free)",
+"https://huggingface.co/learn/agents-course/unit0/introduction"
+],
+"writetools": [
+"Anthropic: writing tools for agents",
+"https://anthropic.com/engineering/writing-tools-for-agents"
+],
+"mcpdocs": [
+"MCP: getting started",
+"https://modelcontextprotocol.io/docs/getting-started/intro"
+],
+"mcproad": [
+"MCP roadmap",
+"https://modelcontextprotocol.io/development/roadmap"
+],
+"skillspec": [
+"Agent Skills",
+"https://agentskills.io/"
+],
+"a2a": [
+"A2A protocol",
+"https://a2a-protocol.org/latest/"
+],
+"lginterrupt": [
+"LangGraph: interrupts",
+"https://docs.langchain.com/oss/python/langgraph/interrupts"
+],
+"agentfw": [
+"Microsoft Agent Framework",
+"https://learn.microsoft.com/en-us/agent-framework/"
+],
+"temporal": [
+"Temporal: durable LangGraph agents",
+"https://temporal.io/blog/temporal-langgraph-plugin-durable-execution"
+],
+"agentevals": [
+"Anthropic: demystifying evals for agents",
+"https://anthropic.com/engineering/demystifying-evals-for-ai-agents"
+],
+"taubench": [
+"tau2-bench",
+"https://github.com/sierra-research/tau2-bench"
+],
+"osmani": [
+"Addy Osmani: agent harness engineering",
+"https://addyosmani.com/blog/agent-harness-engineering/"
+],
+"cs231n": [
+"Stanford CS231n notes",
+"https://cs231n.github.io/"
+],
+"diffcourse": [
+"Hugging Face diffusion course (free)",
+"https://github.com/huggingface/diffusion-models-class"
+],
+"hfaudio": [
+"Hugging Face audio course (free)",
+"https://huggingface.co/learn/audio-course/chapter0/introduction"
+],
+"voicebook": [
+"Voice AI and voice agents, primer",
+"https://voiceaiandvoiceagents.com/"
+],
+"pipecat": [
+"Pipecat",
+"https://github.com/pipecat-ai/pipecat"
+],
+"foundryagents": [
+"Foundry agents overview",
+"https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+],
+"ai103": [
+"AI-103 study guide",
+"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103"
+],
+"owaspllm": [
+"OWASP Top 10 for LLM applications",
+"https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+],
+"owaspagent": [
+"OWASP Top 10 for agentic applications",
+"https://genai.owasp.org/ai-security-initiative/top-10-for-agentic-applications/"
+],
+"litellm": [
+"LiteLLM",
+"https://github.com/BerriAI/litellm"
+],
+"claudecache": [
+"Prompt caching, Claude docs",
+"https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+],
+"srebook": [
+"Google SRE book: cascading failures",
+"https://sre.google/sre-book/addressing-cascading-failures/"
+],
+"finops": [
+"FinOps Framework",
+"https://www.finops.org/framework/"
+],
+"otelgenai": [
+"OpenTelemetry GenAI conventions",
+"https://opentelemetry.io/docs/specs/semconv/gen-ai/"
+],
+"aiact": [
+"EU AI Act explorer",
+"https://artificialintelligenceact.eu/"
+],
+"nistrmf": [
+"NIST AI Risk Management Framework",
+"https://www.nist.gov/itl/ai-risk-management-framework"
+],
+"fairlearn": [
+"Fairlearn",
+"https://fairlearn.org/"
+],
+"modelcards": [
+"Hugging Face: model cards",
+"https://huggingface.co/docs/hub/model-cards"
+],
+"slsa": [
+"SLSA",
+"https://slsa.dev/"
+],
+"safetensors": [
+"safetensors",
+"https://github.com/huggingface/safetensors"
+],
+"azdr": [
+"Azure Well-Architected: disaster recovery",
+"https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery"
+],
+"pyrit": [
+"PyRIT",
+"https://github.com/microsoft/PyRIT"
+],
+"promptfoored": [
+"promptfoo: red teaming guide",
+"https://www.promptfoo.dev/docs/red-team/"
+],
+"tuningbook": [
+"Deep Learning Tuning Playbook",
+"https://github.com/google-research/tuning_playbook"
+],
+"nanochat": [
+"nanochat",
+"https://github.com/karpathy/nanochat"
+],
+"playbook": [
+"The Ultra-Scale Playbook",
+"https://huggingface.co/spaces/nanotron/ultrascale-playbook"
+],
+"mleng": [
+"Machine Learning Engineering Open Book",
+"https://github.com/stas00/ml-engineering"
+],
+"smolcourse": [
+"smol course (free)",
+"https://github.com/huggingface/smol-course"
+],
+"trllora": [
+"TRL: LoRA without regret",
+"https://huggingface.co/docs/trl/lora_without_regret"
+],
+"unsloth": [
+"Unsloth",
+"https://github.com/unslothai/unsloth"
+],
+"hfgrpo": [
+"Hugging Face course: GRPO",
+"https://huggingface.co/docs/course/en/chapter12/6"
+],
+"vllmrepo": [
+"vLLM",
+"https://github.com/vllm-project/vllm"
+],
+"sglang": [
+"SGLang",
+"https://github.com/sgl-project/sglang"
+],
+"kserve": [
+"KServe",
+"https://kserve.github.io/website/"
+],
+"k8sdocs": [
+"Kubernetes tutorials",
+"https://kubernetes.io/docs/tutorials/"
+],
+"kind": [
+"kind",
+"https://kind.sigs.k8s.io/"
+],
+"argocd": [
+"Argo CD",
+"https://argo-cd.readthedocs.io/en/stable/"
+],
+"spinning": [
+"Spinning Up in Deep RL",
+"https://spinningup.openai.com/en/latest/"
+],
+"verifiers": [
+"verifiers",
+"https://github.com/PrimeIntellect-ai/verifiers"
+],
+"sdprimer": [
+"System Design Primer",
+"https://github.com/donnemartin/system-design-primer"
+],
+"hello": [
+"Hello Interview: system design in a hurry",
+"https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction"
+],
+"gmlprod": [
+"Google's Rules of Machine Learning",
+"https://developers.google.com/machine-learning/guides/rules-of-ml"
+],
+"mlints": [
+"ML Interviews Book (free)",
+"https://huyenchip.com/ml-interviews-book/"
+],
+"ddia": [
+"Designing Data-Intensive Applications",
+"https://dataintensive.net/"
+],
+"grpc": [
+"Introduction to gRPC",
+"https://grpc.io/docs/what-is-grpc/introduction/"
+],
+"streamlit": [
+"Streamlit documentation",
+"https://docs.streamlit.io/"
+],
+"tsdocs": [
+"TypeScript handbook",
+"https://www.typescriptlang.org/docs/handbook/intro.html"
+],
+"gtechwrite": [
+"Google technical writing courses (free)",
+"https://developers.google.com/tech-writing"
+],
+"levels": [
+"Levels.fyi",
+"https://www.levels.fyi/"
+],
+"googleeng": [
+"Google engineering practices",
+"https://google.github.io/eng-practices/"
+],
+"mcpapps": [
+"MCP Apps announcement",
+"https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/"
+],
+"ap2": [
+"Google: Agent Payments Protocol",
+"https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol/"
+],
+"speckit": [
+"GitHub Spec Kit",
+"https://github.github.com/spec-kit/index.html"
+],
+"envhub": [
+"Hugging Face blog: Environments Hub",
+"https://huggingface.co/blog/anakin87/environments-hub"
+],
+"worldmodels": [
+"Built In: AI world models explained",
+"https://builtin.com/articles/ai-world-models-explained"
+],
+"worldhero": [
+"World Models, Zero to Hero",
+"https://hackmd.io/@AbdelStark/world-model-from-zero-to-hero"
+],
+"llmd": [
+"llm-d",
+"https://github.com/llm-d/llm-d"
+],
+"cncfllmd": [
+"CNCF: welcome llm-d",
+"https://www.cncf.io/blog/2026/03/24/welcome-llm-d-to-the-cncf-evolving-kubernetes-into-sota-ai-infrastructure/"
+],
+"agentmem": [
+"Agent memory survey, paper",
+"https://arxiv.org/pdf/2603.07670"
+],
+"aitimeline": [
+"FPF: AI Act timeline after the Omnibus",
+"https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
+],
+"lerobot": [
+"LeRobot documentation",
+"https://huggingface.co/docs/lerobot/index"
+],
+"vlastate": [
+"NVIDIA: state of robot VLA research",
+"https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/"
+]
+}
