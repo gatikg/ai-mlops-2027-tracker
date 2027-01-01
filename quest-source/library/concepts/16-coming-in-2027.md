@@ -1,14 +1,14 @@
 # 16. What's coming in 2027
 
-Checked on **29 December 2026**. Predictions about AI often fail, so each item is marked by how sure it is. New items go into the [2027 slots](../PLAN-30-SEP-2027.md), so the 12 levels don't move.
+Checked on **1 January 2027**. Predictions about AI often fail, so each item is marked by how sure it is. New items go into the [2027 slots](../PLAN-30-SEP-2027.md), so the 12 levels don't move.
 
 ## Dated or already under way
 
 | What | When | Why you care | What to build |
 |---|---|---|---|
-| [MCP's next release](https://modelcontextprotocol.io/development/roadmap) | Target 30 March, then the autumn | Priorities: servers that push events, agent identity, tools discovered as needed, cleaner tool results | Flagship A |
+| [MCP's next release](https://modelcontextprotocol.io/development/roadmap) | 30 March, then 28 September. [The list](https://voting.modelcontextprotocol.io/p/releases/2027-03-30) locks on 15 January, and test libraries arrive on 13 February | Priorities: servers that push events, agent identity, tools discovered as needed, cleaner tool results | Flagship A |
 | [Agent standards under one foundation](https://dev.to/kanukkr/ai-agent-standards-in-december-2026-mcp-agent-skills-a2a-and-the-new-interoperable-context-3d2b) | Now | MCP, A2A (agent to agent), Agent Skills and AGENTS.md now share a neutral home | Add an AGENTS.md to every repo. Connect two agents with A2A |
-| [AWS ML Engineer exam, new version](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) | January onwards, date not confirmed | Old study material goes stale | Optional boss exam |
+| [AWS ML Engineer exam, new version](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) | 14 January | Old study material goes stale | Optional boss exam |
 | [Azure's agentic DevOps exam](https://kodekloud.com/blog/devops-cloud-ai-certifications/) (AZ-401) replaces AZ-400 | 1 February | Shows where DevOps is heading | Optional |
 | [EU AI Act, stand-alone high-risk systems](https://www.whitecase.com/insight-alert/eu-agrees-digital-omnibus-deal-simplify-ai-rules) | 2 December 2027 | Companies selling to Europe need logs, documentation and human oversight | Write a model card and risk record for Projects 1 and 4 |
 | India's DPDP duties | Around mid-May 2027 | Consent, deletion and breach reporting become daily engineering work | Data map and deletion test in Project 3 |

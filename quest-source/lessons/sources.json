@@ -666,5 +666,9 @@
 "nistdp": [
 "NIST SP 800-226: evaluating differential privacy",
 "https://csrc.nist.gov/pubs/sp/800/226/final"
+],
+"mcprel": [
+"MCP: the March 2027 release, proposal by proposal",
+"https://voting.modelcontextprotocol.io/p/releases/2027-03-30"
 ]
 }

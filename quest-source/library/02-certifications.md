@@ -30,7 +30,7 @@ So take **few, well-known** ones, and spend the rest of the time building. A res
 
 **Two changes from the first version of this plan.** The Databricks exam replaced **DP-750**, which covers much the same ground but is too new to show up in the counts I found. **AI-300** moved from required to optional for the same reason, and its time went to evals, which more than half of AI engineering posts ask for.
 
-**How sure is this?** The counts come from [Axial Search](https://axialsearch.com), [Square1 AI](https://square1ai.com) and [CertDemand](https://certdemand.com), mostly for the United States. Counts move a lot from month to month, and I found no solid count for India. Before you pay for any exam, search its name on LinkedIn and Naukri for the city you want.
+**How sure is this?** The counts come from [Axial Search](https://axialsearch.com), [Square1 AI](https://square1ai.com) and [CertDemand](https://certdemand.com), mostly for the United States. Counts move a lot from month to month, and I found no large count for India. One small sample of [30 AI engineer posts in India](https://buildaicareers.com/blog/ai-engineer-jobs-in-india/), from November 2026, lists no certificates. It does list Python (25), language models (23), cloud (19), monitoring or MLOps (16), agents (15), RAG (15) and evals (13). Before you pay for any exam, search its name on LinkedIn and Naukri for the city you want.
 
 ## Certificates that build skill
 
@@ -57,7 +57,7 @@ Few job ads name these, so don't expect them to get you an interview by themselv
 1. **Claude Certified Developer isn't fully free.** The learning is. The exam costs **$125**, runs 120 minutes and needs 720 out of 1,000. You must work for a **Claude Partner Network** organisation and register with its email, as [Pearson's page](https://www.pearsonvue.com/us/en/anthropic.html) also says. People studying alone can't register yet. [Masai's guide](https://www.masaischool.com/resources/claude-certification-eligibility-and-fees), checked on 25 December 2026, says Infosys, TCS and Wipro have announced large programmes. So do the courses now, and ask your employer about the exam.
 2. **AWS Machine Learning Specialty is gone.** The last exam day was 31 March 2026. Ignore older advice about it.
 3. **Azure DP-100 and AI-102 are gone.** They retired in June 2026. **AI-300** and **AI-103** replaced them. AI-900 became AI-901.
-4. **AWS ML Engineer Associate is changing right now.** The old version (MLA-C01) is ending, with 13 January 2027 shown as its last day, although AWS's page gives conflicting dates for English. Study for the **new version (C02)**.
+4. **AWS ML Engineer Associate is changing right now.** The old English version (MLA-C01) ended on 28 September 2026, and [AWS says](https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/) the new one opens on **14 January 2027**. Study for the **new version (C02)**.
 
 ## Free learning and badges
 

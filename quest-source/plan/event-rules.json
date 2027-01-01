@@ -14,6 +14,16 @@
  },
  "dates": [
   [
+   "2027-01-15",
+   "MCP locks the list for its March release",
+   "Proposals not finished by this date move to a later release, so read the list then"
+  ],
+  [
+   "2027-02-13",
+   "Test versions of the MCP libraries",
+   "Try your upgrade checker on them before everyone else does"
+  ],
+  [
    "2027-03-30",
    "MCP's next release",
    "If it holds. Run your checker against it"

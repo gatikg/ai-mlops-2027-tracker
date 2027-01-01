@@ -8,7 +8,14 @@ title: MCP goes stateless
 
 **Why it matters:** with sessions, all calls had to reach the *same* copy of your server. Now any copy can answer, so ordinary scaling works.
 
-**Next on the roadmap:** events started by the server, plain HTTP even for local servers, better **agent identity**, tools discovered when needed instead of all at once, and cleaner results. The next release is targeted for **30 March 2027**, with another around the end of September.
+**Next on the roadmap:** events started by the server, plain HTTP even for local servers, better **agent identity**, tools discovered when needed instead of all at once, and cleaner results. The next release is set for **30 March 2027**, and another for 28 September.
+
+**What's lined up for March** (checked on 1 January). Six proposals have been voted through, and three touch your code:
+- **Events:** an add-on that lets an agent react when something happens, such as a code push. The client can ask now and then, keep a stream open, or receive signed calls to a web address
+- **Language:** each request can say which language the person prefers
+- **Data kept apart from transport:** the meaning of a message no longer depends on how it travels
+
+**The dates:** the list locks on 15 January, test versions of the libraries arrive on 13 February, and only critical fixes go in after 28 February. An accepted proposal that isn't finished by 15 January waits for a later release.
 
 ### Do it
 1. Run `05_mcp_upgrade_check.py` on three public servers
@@ -33,7 +40,8 @@ Q: How do you keep state on a stateless server?
 A: Store it outside, give the client an id for it, and check on each call that this user may use that id.
 
 ### Go deeper
-mcproad: The official priorities and dates
+mcproad: The official priorities
+mcprel: The live list of what's going into March
 
 ## n2
 status: Growing
